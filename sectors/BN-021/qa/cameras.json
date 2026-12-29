@@ -1,0 +1,148 @@
+{
+  "sector_id": "BN-021",
+  "sector_name": "Breitenrain East, Wankdorf South & Guisanplatz",
+  "matched_video_frames": 0,
+  "selected_video_refs": 0,
+  "shots": [
+    {
+      "name": "BN-021_street_00",
+      "out": "BN-021_street_00.jpg",
+      "pos": [
+        -144276.0,
+        568.87,
+        476100.0
+      ],
+      "target": [
+        -144300.0,
+        569.92,
+        476100.0
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -144276.0,
+      "py": 568.87,
+      "pz": 476100.0,
+      "yawDeg": 270.0
+    },
+    {
+      "name": "BN-021_street_01",
+      "out": "BN-021_street_01.jpg",
+      "pos": [
+        -143985.05,
+        561.26,
+        476001.7
+      ],
+      "target": [
+        -143987.57,
+        563.83,
+        475977.7
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -143985.05,
+      "py": 561.26,
+      "pz": 476001.7,
+      "yawDeg": 354.0
+    },
+    {
+      "name": "BN-021_street_02",
+      "out": "BN-021_street_02.jpg",
+      "pos": [
+        -143728.93,
+        562.36,
+        476267.81
+      ],
+      "target": [
+        -143704.93,
+        562.06,
+        476267.77
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -143728.93,
+      "py": 562.36,
+      "pz": 476267.81,
+      "yawDeg": 89.9
+    },
+    {
+      "name": "BN-021_aerial_se",
+      "out": "BN-021_aerial_se.jpg",
+      "pos": [
+        -143807.85,
+        996.92,
+        475607.85
+      ],
+      "target": [
+        -144300.0,
+        572.92,
+        476100.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -143807.85,
+      "py": 996.92,
+      "pz": 475607.85,
+      "yawDeg": 225.0
+    },
+    {
+      "name": "BN-021_aerial_nw",
+      "out": "BN-021_aerial_nw.jpg",
+      "pos": [
+        -144792.15,
+        996.92,
+        476592.15
+      ],
+      "target": [
+        -144300.0,
+        572.92,
+        476100.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -144792.15,
+      "py": 996.92,
+      "pz": 476592.15,
+      "yawDeg": 45.0
+    },
+    {
+      "name": "BN-021_night_qa",
+      "out": "BN-021_night_qa.jpg",
+      "pos": [
+        -144276.0,
+        568.87,
+        476100.0
+      ],
+      "target": [
+        -144300.0,
+        569.92,
+        476100.0
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 22.5,
+      "px": -144276.0,
+      "py": 568.87,
+      "pz": 476100.0,
+      "yawDeg": 270.0
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "sector_id": "BN-013",
+  "sector_name": "Laenggasse West & Neufeld",
+  "matched_video_frames": 0,
+  "selected_video_refs": 0,
+  "shots": [
+    {
+      "name": "BN-013_street_00",
+      "out": "BN-013_street_00.jpg",
+      "pos": [
+        -147676.0,
+        566.79,
+        476100.0
+      ],
+      "target": [
+        -147700.0,
+        568.84,
+        476100.0
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -147676.0,
+      "py": 566.79,
+      "pz": 476100.0,
+      "yawDeg": 270.0
+    },
+    {
+      "name": "BN-013_street_01",
+      "out": "BN-013_street_01.jpg",
+      "pos": [
+        -147301.36,
+        559.08,
+        476564.6
+      ],
+      "target": [
+        -147301.38,
+        562.31,
+        476540.6
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -147301.36,
+      "py": 559.08,
+      "pz": 476564.6,
+      "yawDeg": 360.0
+    },
+    {
+      "name": "BN-013_street_02",
+      "out": "BN-013_street_02.jpg",
+      "pos": [
+        -147503.94,
+        558.74,
+        476535.84
+      ],
+      "target": [
+        -147479.94,
+        561.37,
+        476535.8
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -147503.94,
+      "py": 558.74,
+      "pz": 476535.84,
+      "yawDeg": 89.9
+    },
+    {
+      "name": "BN-013_aerial_se",
+      "out": "BN-013_aerial_se.jpg",
+      "pos": [
+        -147207.85,
+        995.84,
+        475607.85
+      ],
+      "target": [
+        -147700.0,
+        571.84,
+        476100.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -147207.85,
+      "py": 995.84,
+      "pz": 475607.85,
+      "yawDeg": 225.0
+    },
+    {
+      "name": "BN-013_aerial_nw",
+      "out": "BN-013_aerial_nw.jpg",
+      "pos": [
+        -148192.15,
+        995.84,
+        476592.15
+      ],
+      "target": [
+        -147700.0,
+        571.84,
+        476100.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -148192.15,
+      "py": 995.84,
+      "pz": 476592.15,
+      "yawDeg": 45.0
+    },
+    {
+      "name": "BN-013_night_qa",
+      "out": "BN-013_night_qa.jpg",
+      "pos": [
+        -147676.0,
+        566.79,
+        476100.0
+      ],
+      "target": [
+        -147700.0,
+        568.84,
+        476100.0
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 22.5,
+      "px": -147676.0,
+      "py": 566.79,
+      "pz": 476100.0,
+      "yawDeg": 270.0
+    }
+  ]
+}

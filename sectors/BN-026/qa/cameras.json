@@ -1,0 +1,148 @@
+{
+  "sector_id": "BN-026",
+  "sector_name": "Zentrum Paul Klee, Wittigkofen & Saali",
+  "matched_video_frames": 0,
+  "selected_video_refs": 0,
+  "shots": [
+    {
+      "name": "BN-026_street_00",
+      "out": "BN-026_street_00.jpg",
+      "pos": [
+        -142976.0,
+        563.01,
+        478450.0
+      ],
+      "target": [
+        -143000.0,
+        566.16,
+        478450.0
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -142976.0,
+      "py": 563.01,
+      "pz": 478450.0,
+      "yawDeg": 270.0
+    },
+    {
+      "name": "BN-026_street_01",
+      "out": "BN-026_street_01.jpg",
+      "pos": [
+        -143505.04,
+        562.04,
+        477765.79
+      ],
+      "target": [
+        -143515.67,
+        565.04,
+        477752.4
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -143505.04,
+      "py": 562.04,
+      "pz": 477765.79,
+      "yawDeg": 321.6
+    },
+    {
+      "name": "BN-026_street_02",
+      "out": "BN-026_street_02.jpg",
+      "pos": [
+        -143528.28,
+        556.08,
+        477911.9
+      ],
+      "target": [
+        -143516.28,
+        557.97,
+        477911.86
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -143528.28,
+      "py": 556.08,
+      "pz": 477911.9,
+      "yawDeg": 89.8
+    },
+    {
+      "name": "BN-026_aerial_se",
+      "out": "BN-026_aerial_se.jpg",
+      "pos": [
+        -141974.7,
+        1461.16,
+        477424.7
+      ],
+      "target": [
+        -143000.0,
+        569.16,
+        478450.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -141974.7,
+      "py": 1461.16,
+      "pz": 477424.7,
+      "yawDeg": 225.0
+    },
+    {
+      "name": "BN-026_aerial_nw",
+      "out": "BN-026_aerial_nw.jpg",
+      "pos": [
+        -144025.3,
+        1461.16,
+        479475.3
+      ],
+      "target": [
+        -143000.0,
+        569.16,
+        478450.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -144025.3,
+      "py": 1461.16,
+      "pz": 479475.3,
+      "yawDeg": 45.0
+    },
+    {
+      "name": "BN-026_night_qa",
+      "out": "BN-026_night_qa.jpg",
+      "pos": [
+        -142976.0,
+        563.01,
+        478450.0
+      ],
+      "target": [
+        -143000.0,
+        566.16,
+        478450.0
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 22.5,
+      "px": -142976.0,
+      "py": 563.01,
+      "pz": 478450.0,
+      "yawDeg": 270.0
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "sector_id": "BN-031",
+  "sector_name": "North Bern Worblaufen & Ittigen Border",
+  "matched_video_frames": 0,
+  "selected_video_refs": 0,
+  "shots": [
+    {
+      "name": "BN-031_street_00",
+      "out": "BN-031_street_00.jpg",
+      "pos": [
+        -144576.0,
+        554.99,
+        473400.0
+      ],
+      "target": [
+        -144600.0,
+        563.8,
+        473400.0
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -144576.0,
+      "py": 554.99,
+      "pz": 473400.0,
+      "yawDeg": 270.0
+    },
+    {
+      "name": "BN-031_aerial_se",
+      "out": "BN-031_aerial_se.jpg",
+      "pos": [
+        -143861.78,
+        1206.8,
+        472661.78
+      ],
+      "target": [
+        -144600.0,
+        566.8,
+        473400.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -143861.78,
+      "py": 1206.8,
+      "pz": 472661.78,
+      "yawDeg": 225.0
+    },
+    {
+      "name": "BN-031_aerial_nw",
+      "out": "BN-031_aerial_nw.jpg",
+      "pos": [
+        -145338.22,
+        1206.8,
+        474138.22
+      ],
+      "target": [
+        -144600.0,
+        566.8,
+        473400.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -145338.22,
+      "py": 1206.8,
+      "pz": 474138.22,
+      "yawDeg": 45.0
+    },
+    {
+      "name": "BN-031_night_qa",
+      "out": "BN-031_night_qa.jpg",
+      "pos": [
+        -144576.0,
+        554.99,
+        473400.0
+      ],
+      "target": [
+        -144600.0,
+        563.8,
+        473400.0
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 22.5,
+      "px": -144576.0,
+      "py": 554.99,
+      "pz": 473400.0,
+      "yawDeg": 270.0
+    }
+  ]
+}

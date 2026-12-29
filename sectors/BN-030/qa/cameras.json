@@ -1,0 +1,148 @@
+{
+  "sector_id": "BN-030",
+  "sector_name": "Wankdorf Stadium, Wylerfeld & Worblaufen South",
+  "matched_video_frames": 0,
+  "selected_video_refs": 0,
+  "shots": [
+    {
+      "name": "BN-030_street_00",
+      "out": "BN-030_street_00.jpg",
+      "pos": [
+        -144580.59,
+        539.82,
+        474888.91
+      ],
+      "target": [
+        -144600.0,
+        546.4,
+        474900.0
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -144580.59,
+      "py": 539.82,
+      "pz": 474888.91,
+      "yawDeg": 240.3
+    },
+    {
+      "name": "BN-030_street_01",
+      "out": "BN-030_street_01.jpg",
+      "pos": [
+        -144463.61,
+        540.97,
+        474780.19
+      ],
+      "target": [
+        -144474.63,
+        542.73,
+        474756.19
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -144463.61,
+      "py": 540.97,
+      "pz": 474780.19,
+      "yawDeg": 335.3
+    },
+    {
+      "name": "BN-030_street_02",
+      "out": "BN-030_street_02.jpg",
+      "pos": [
+        -144465.26,
+        544.72,
+        474882.87
+      ],
+      "target": [
+        -144456.26,
+        547.25,
+        474882.83
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -144465.26,
+      "py": 544.72,
+      "pz": 474882.87,
+      "yawDeg": 89.8
+    },
+    {
+      "name": "BN-030_aerial_se",
+      "out": "BN-030_aerial_se.jpg",
+      "pos": [
+        -143861.78,
+        1189.4,
+        474161.78
+      ],
+      "target": [
+        -144600.0,
+        549.4,
+        474900.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -143861.78,
+      "py": 1189.4,
+      "pz": 474161.78,
+      "yawDeg": 225.0
+    },
+    {
+      "name": "BN-030_aerial_nw",
+      "out": "BN-030_aerial_nw.jpg",
+      "pos": [
+        -145338.22,
+        1189.4,
+        475638.22
+      ],
+      "target": [
+        -144600.0,
+        549.4,
+        474900.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -145338.22,
+      "py": 1189.4,
+      "pz": 475638.22,
+      "yawDeg": 45.0
+    },
+    {
+      "name": "BN-030_night_qa",
+      "out": "BN-030_night_qa.jpg",
+      "pos": [
+        -144580.59,
+        539.82,
+        474888.91
+      ],
+      "target": [
+        -144600.0,
+        546.4,
+        474900.0
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 22.5,
+      "px": -144580.59,
+      "py": 539.82,
+      "pz": 474888.91,
+      "yawDeg": 240.3
+    }
+  ]
+}

@@ -62,8 +62,9 @@ def _box_rotated(
             mat,
             uv_scale=uv_scale,
         )
-    # Top cap (outward +Y)
-    m.add_poly_world([loc(x, y1, z) for x, z in reversed(corners)], mat)
+    # Top cap (corners has area < 0 in XZ -> CCW in Blender XY -> strictly upward +Z normal + planar UVs!)
+    top_uvs = [((x - cx) * 0.45, (z - cz) * 0.45) for x, z in corners]
+    m.add_poly_world([loc(x, y1, z) for x, z in corners], mat, uvs=top_uvs)
 
 
 def _cylinder_prism(
@@ -100,7 +101,8 @@ def _cylinder_prism(
             uv_scale=uv_scale,
         )
     if cap_top and r_top > 0.02:
-        m.add_poly_world([loc(x, y1, z) for x, z in reversed(ring_t)], mat)
+        top_uvs = [((x - cx) * 0.45, (z - cz) * 0.45) for x, z in ring_t]
+        m.add_poly_world([loc(x, y1, z) for x, z in ring_t], mat, uvs=top_uvs)
 
 
 def add_bern_fountain(
@@ -487,10 +489,11 @@ def build_sector_tree_entries(
             "sectorId": sector_id,
             "region": "ch-bern",
             "name": f"Bern Tree ({t.get('genus') or 'Broadleaf'})",
-            "model": t.get("model", "tree_broadleaf_lod1.glb"),
+            "glb": t.get("model", "tree_broadleaf_lod1.glb"),
             "x": round(wx, 2),
-            "y": round(wy, 2),
             "z": round(wz, 2),
+            "yOffset": -0.08,
+            "groundAnchor": [round(wx, 2), round(wz, 2)],
             "yawDeg": float(h_yaw),
             "scale": float(t.get("scale", 0.92)),
             "radius": 280.0,

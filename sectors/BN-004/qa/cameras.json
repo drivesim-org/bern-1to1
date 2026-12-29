@@ -1,0 +1,276 @@
+{
+  "sector_id": "BN-004",
+  "sector_name": "Nydeggbruecke, Gerechtigkeitsgasse & BaerenPark",
+  "matched_video_frames": 49,
+  "selected_video_refs": 6,
+  "shots": [
+    {
+      "name": "BN-004_vref_00_walk_011",
+      "out": "BN-004_vref_00_walk_011.jpg",
+      "pos": [
+        -145614.11,
+        526.54,
+        477313.98
+      ],
+      "target": [
+        -145578.34,
+        527.29,
+        477309.9
+      ],
+      "eye_above_ground": 1.85,
+      "target_above_ground": 2.8,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -145614.11,
+      "py": 526.54,
+      "pz": 477313.98,
+      "yawDeg": 83.5,
+      "ref_video_frame": "/home/user/.gemini/antigravity/scratch/drivesim-bern-1to1/keyframes/walk_011/f_00147.jpg",
+      "ref_label": "walk_011 f_00147.jpg t=871s"
+    },
+    {
+      "name": "BN-004_vref_01_walk_011",
+      "out": "BN-004_vref_01_walk_011.jpg",
+      "pos": [
+        -145574.4,
+        526.35,
+        477309.44
+      ],
+      "target": [
+        -145538.41,
+        527.63,
+        477308.62
+      ],
+      "eye_above_ground": 1.85,
+      "target_above_ground": 2.8,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -145574.4,
+      "py": 526.35,
+      "pz": 477309.44,
+      "yawDeg": 88.7,
+      "ref_video_frame": "/home/user/.gemini/antigravity/scratch/drivesim-bern-1to1/keyframes/walk_011/f_00151.jpg",
+      "ref_label": "walk_011 f_00151.jpg t=895s"
+    },
+    {
+      "name": "BN-004_vref_02_walk_011",
+      "out": "BN-004_vref_02_walk_011.jpg",
+      "pos": [
+        -145535.13,
+        526.59,
+        477313.63
+      ],
+      "target": [
+        -145501.13,
+        520.49,
+        477325.47
+      ],
+      "eye_above_ground": 1.85,
+      "target_above_ground": 2.8,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -145535.13,
+      "py": 526.59,
+      "pz": 477313.63,
+      "yawDeg": 109.2,
+      "ref_video_frame": "/home/user/.gemini/antigravity/scratch/drivesim-bern-1to1/keyframes/walk_011/f_00155.jpg",
+      "ref_label": "walk_011 f_00155.jpg t=919s"
+    },
+    {
+      "name": "BN-004_vref_03_walk_011",
+      "out": "BN-004_vref_03_walk_011.jpg",
+      "pos": [
+        -145576.13,
+        529.13,
+        477347.65
+      ],
+      "target": [
+        -145611.7,
+        531.08,
+        477353.22
+      ],
+      "eye_above_ground": 1.85,
+      "target_above_ground": 2.8,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -145576.13,
+      "py": 529.13,
+      "pz": 477347.65,
+      "yawDeg": 261.1,
+      "ref_video_frame": "/home/user/.gemini/antigravity/scratch/drivesim-bern-1to1/keyframes/walk_011/f_00163.jpg",
+      "ref_label": "walk_011 f_00163.jpg t=966s"
+    },
+    {
+      "name": "BN-004_vref_04_walk_011",
+      "out": "BN-004_vref_04_walk_011.jpg",
+      "pos": [
+        -145603.15,
+        529.99,
+        477356.01
+      ],
+      "target": [
+        -145637.81,
+        531.93,
+        477365.75
+      ],
+      "eye_above_ground": 1.85,
+      "target_above_ground": 2.8,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -145603.15,
+      "py": 529.99,
+      "pz": 477356.01,
+      "yawDeg": 254.3,
+      "ref_video_frame": "/home/user/.gemini/antigravity/scratch/drivesim-bern-1to1/keyframes/walk_011/f_00167.jpg",
+      "ref_label": "walk_011 f_00167.jpg t=990s"
+    },
+    {
+      "name": "BN-004_vref_05_walk_011",
+      "out": "BN-004_vref_05_walk_011.jpg",
+      "pos": [
+        -145595.41,
+        529.67,
+        477407.01
+      ],
+      "target": [
+        -145560.95,
+        528.7,
+        477396.6
+      ],
+      "eye_above_ground": 1.85,
+      "target_above_ground": 2.8,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -145595.41,
+      "py": 529.67,
+      "pz": 477407.01,
+      "yawDeg": 73.2,
+      "ref_video_frame": "/home/user/.gemini/antigravity/scratch/drivesim-bern-1to1/keyframes/walk_011/f_00271.jpg",
+      "ref_label": "walk_011 f_00271.jpg t=1608s"
+    },
+    {
+      "name": "BN-004_hero_nydegg",
+      "out": "BN-004_hero_nydegg.jpg",
+      "pos": [
+        -145365.0,
+        529.91,
+        477312.0
+      ],
+      "target": [
+        -145310.0,
+        510.28,
+        477380.0
+      ],
+      "fov": 62.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -145365.0,
+      "py": 529.91,
+      "pz": 477312.0,
+      "yawDeg": 141.0
+    },
+    {
+      "name": "BN-004_hero_baerenpark",
+      "out": "BN-004_hero_baerenpark.jpg",
+      "pos": [
+        -145283.8,
+        519.43,
+        477436.4
+      ],
+      "target": [
+        -145218.8,
+        525.91,
+        477471.4
+      ],
+      "fov": 62.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -145283.8,
+      "py": 519.43,
+      "pz": 477436.4,
+      "yawDeg": 118.3
+    },
+    {
+      "name": "BN-004_aerial_se",
+      "out": "BN-004_aerial_se.jpg",
+      "pos": [
+        -144962.91,
+        763.0,
+        477187.91
+      ],
+      "target": [
+        -145250.0,
+        519.0,
+        477475.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -144962.91,
+      "py": 763.0,
+      "pz": 477187.91,
+      "yawDeg": 225.0
+    },
+    {
+      "name": "BN-004_aerial_nw",
+      "out": "BN-004_aerial_nw.jpg",
+      "pos": [
+        -145537.09,
+        763.0,
+        477762.09
+      ],
+      "target": [
+        -145250.0,
+        519.0,
+        477475.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -145537.09,
+      "py": 763.0,
+      "pz": 477762.09,
+      "yawDeg": 45.0
+    },
+    {
+      "name": "BN-004_night_qa",
+      "out": "BN-004_night_qa.jpg",
+      "pos": [
+        -145614.11,
+        526.54,
+        477313.98
+      ],
+      "target": [
+        -145578.34,
+        527.29,
+        477309.9
+      ],
+      "eye_above_ground": 1.85,
+      "target_above_ground": 2.8,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 22.5,
+      "px": -145614.11,
+      "py": 526.54,
+      "pz": 477313.98,
+      "yawDeg": 83.5
+    }
+  ]
+}

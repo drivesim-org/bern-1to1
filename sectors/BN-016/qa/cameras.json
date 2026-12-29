@@ -1,0 +1,148 @@
+{
+  "sector_id": "BN-016",
+  "sector_name": "Fischermaetteli & Weissenbuehl West",
+  "matched_video_frames": 0,
+  "selected_video_refs": 0,
+  "shots": [
+    {
+      "name": "BN-016_street_00",
+      "out": "BN-016_street_00.jpg",
+      "pos": [
+        -147676.0,
+        565.93,
+        479200.0
+      ],
+      "target": [
+        -147700.0,
+        568.44,
+        479200.0
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -147676.0,
+      "py": 565.93,
+      "pz": 479200.0,
+      "yawDeg": 270.0
+    },
+    {
+      "name": "BN-016_street_01",
+      "out": "BN-016_street_01.jpg",
+      "pos": [
+        -147221.85,
+        546.31,
+        478897.21
+      ],
+      "target": [
+        -147221.87,
+        547.27,
+        478873.21
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -147221.85,
+      "py": 546.31,
+      "pz": 478897.21,
+      "yawDeg": 360.0
+    },
+    {
+      "name": "BN-016_street_02",
+      "out": "BN-016_street_02.jpg",
+      "pos": [
+        -147477.73,
+        548.78,
+        478697.02
+      ],
+      "target": [
+        -147453.73,
+        551.61,
+        478701.98
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -147477.73,
+      "py": 548.78,
+      "pz": 478697.02,
+      "yawDeg": 101.7
+    },
+    {
+      "name": "BN-016_aerial_se",
+      "out": "BN-016_aerial_se.jpg",
+      "pos": [
+        -147207.85,
+        995.44,
+        478707.85
+      ],
+      "target": [
+        -147700.0,
+        571.44,
+        479200.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -147207.85,
+      "py": 995.44,
+      "pz": 478707.85,
+      "yawDeg": 225.0
+    },
+    {
+      "name": "BN-016_aerial_nw",
+      "out": "BN-016_aerial_nw.jpg",
+      "pos": [
+        -148192.15,
+        995.44,
+        479692.15
+      ],
+      "target": [
+        -147700.0,
+        571.44,
+        479200.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -148192.15,
+      "py": 995.44,
+      "pz": 479692.15,
+      "yawDeg": 45.0
+    },
+    {
+      "name": "BN-016_night_qa",
+      "out": "BN-016_night_qa.jpg",
+      "pos": [
+        -147676.0,
+        565.93,
+        479200.0
+      ],
+      "target": [
+        -147700.0,
+        568.44,
+        479200.0
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 22.5,
+      "px": -147676.0,
+      "py": 565.93,
+      "pz": 479200.0,
+      "yawDeg": 270.0
+    }
+  ]
+}

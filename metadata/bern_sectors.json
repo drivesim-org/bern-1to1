@@ -1,0 +1,2821 @@
+{
+  "city": "Bern, Switzerland",
+  "region": "ch-bern",
+  "total_sectors": 32,
+  "sectors": [
+    {
+      "id": "BN-001",
+      "name": "Zytglogge, Kramgasse & Kornhausplatz",
+      "tier": 1,
+      "bbox": [
+        -146250,
+        477250,
+        -145600,
+        477700
+      ],
+      "anchor_xz": [
+        -145925.0,
+        477475.0
+      ],
+      "tiles": [
+        [
+          107,
+          1354
+        ],
+        [
+          107,
+          1355
+        ],
+        [
+          108,
+          1354
+        ],
+        [
+          108,
+          1355
+        ]
+      ],
+      "hero_landmarks": [
+        "Zytglogge Clock Tower",
+        "Kindlifresserbrunnen",
+        "Kornhaus",
+        "Einstein House",
+        "Kramgasse Lauben",
+        "Rathaus Bern",
+        "Berner Muenster",
+        "Mosesbrunnen"
+      ],
+      "buildings": 541,
+      "arcades": 13,
+      "fountains": 26,
+      "trees": 0,
+      "walks_covering": [
+        11,
+        12,
+        16,
+        23,
+        39,
+        47,
+        50,
+        72,
+        95,
+        105
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 281
+    },
+    {
+      "id": "BN-002",
+      "name": "Marktgasse, Kaefigturm & Baerenplatz",
+      "tier": 1,
+      "bbox": [
+        -146550,
+        477250,
+        -146250,
+        477700
+      ],
+      "anchor_xz": [
+        -146400.0,
+        477475.0
+      ],
+      "tiles": [
+        [
+          106,
+          1354
+        ],
+        [
+          106,
+          1355
+        ],
+        [
+          107,
+          1354
+        ],
+        [
+          107,
+          1355
+        ]
+      ],
+      "hero_landmarks": [
+        "Kaefigturm Tower",
+        "Baerenplatz",
+        "Waisenhausplatz",
+        "Anna-Seiler-Brunnen",
+        "Schuetzenbrunnen",
+        "Marktgasse Lauben"
+      ],
+      "buildings": 160,
+      "arcades": 1,
+      "fountains": 10,
+      "trees": 0,
+      "walks_covering": [
+        12,
+        16,
+        18,
+        50,
+        95
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 45
+    },
+    {
+      "id": "BN-003",
+      "name": "Bahnhofplatz, Spitalgasse & Heiliggeistkirche",
+      "tier": 1,
+      "bbox": [
+        -147100,
+        477250,
+        -146550,
+        477700
+      ],
+      "anchor_xz": [
+        -146825.0,
+        477475.0
+      ],
+      "tiles": [
+        [
+          105,
+          1354
+        ],
+        [
+          105,
+          1355
+        ],
+        [
+          106,
+          1354
+        ],
+        [
+          106,
+          1355
+        ]
+      ],
+      "hero_landmarks": [
+        "Bern Hauptbahnhof Glass Baldachin",
+        "Heiliggeistkirche",
+        "Loeb Department Store",
+        "Pfeiferbrunnen",
+        "Buergerspital",
+        "Spitalgasse Lauben"
+      ],
+      "buildings": 172,
+      "arcades": 20,
+      "fountains": 6,
+      "trees": 0,
+      "walks_covering": [
+        1,
+        4,
+        5,
+        8,
+        12,
+        16,
+        18,
+        25,
+        41,
+        49,
+        50,
+        53,
+        56,
+        80
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 274
+    },
+    {
+      "id": "BN-004",
+      "name": "Nydeggbruecke, Gerechtigkeitsgasse & BaerenPark",
+      "tier": 1,
+      "bbox": [
+        -145600,
+        477250,
+        -144900,
+        477700
+      ],
+      "anchor_xz": [
+        -145250.0,
+        477475.0
+      ],
+      "tiles": [
+        [
+          108,
+          1354
+        ],
+        [
+          108,
+          1355
+        ],
+        [
+          109,
+          1354
+        ],
+        [
+          109,
+          1355
+        ],
+        [
+          110,
+          1354
+        ],
+        [
+          110,
+          1355
+        ]
+      ],
+      "hero_landmarks": [
+        "Nydeggbruecke Arch Bridge",
+        "Untertorbruecke",
+        "Nydeggkirche",
+        "BaerenPark Terraces",
+        "Gerechtigkeitsbrunnen",
+        "Laeuferbrunnen",
+        "Matte East"
+      ],
+      "buildings": 441,
+      "arcades": 11,
+      "fountains": 10,
+      "trees": 0,
+      "walks_covering": [
+        11,
+        23,
+        24,
+        33,
+        37,
+        47,
+        59,
+        66,
+        72,
+        88
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 304
+    },
+    {
+      "id": "BN-005",
+      "name": "Bundeshaus, Bundesplatz & Kleine Schanze",
+      "tier": 1,
+      "bbox": [
+        -146550,
+        477700,
+        -146250,
+        478300
+      ],
+      "anchor_xz": [
+        -146400.0,
+        478000.0
+      ],
+      "tiles": [
+        [
+          106,
+          1355
+        ],
+        [
+          106,
+          1356
+        ],
+        [
+          107,
+          1355
+        ],
+        [
+          107,
+          1356
+        ]
+      ],
+      "hero_landmarks": [
+        "Bundeshaus Federal Palace Dome",
+        "Bundesplatz Fountain Plaza",
+        "Swiss National Bank",
+        "Berner Kantonalbank",
+        "Kleine Schanze",
+        "Marzili West"
+      ],
+      "buildings": 163,
+      "arcades": 6,
+      "fountains": 1,
+      "trees": 0,
+      "walks_covering": [
+        16,
+        18,
+        54,
+        60,
+        80,
+        82,
+        95
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 336
+    },
+    {
+      "id": "BN-006",
+      "name": "Kirchenfeldbruecke, Casinoplatz & Helvetiaplatz",
+      "tier": 1,
+      "bbox": [
+        -146250,
+        477700,
+        -145600,
+        478300
+      ],
+      "anchor_xz": [
+        -145925.0,
+        478000.0
+      ],
+      "tiles": [
+        [
+          107,
+          1355
+        ],
+        [
+          107,
+          1356
+        ],
+        [
+          108,
+          1355
+        ],
+        [
+          108,
+          1356
+        ]
+      ],
+      "hero_landmarks": [
+        "Kirchenfeldbruecke Steel Arch",
+        "Casino Bern",
+        "Bernisches Historisches Museum",
+        "Kunsthalle Bern",
+        "Alpines Museum",
+        "Dalmazibruecke"
+      ],
+      "buildings": 395,
+      "arcades": 7,
+      "fountains": 2,
+      "trees": 0,
+      "walks_covering": [
+        16,
+        18,
+        28,
+        34,
+        37,
+        46,
+        54,
+        82,
+        95
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 460
+    },
+    {
+      "id": "BN-007",
+      "name": "Monbijou North, Hirschengraben & Welle",
+      "tier": 1,
+      "bbox": [
+        -147100,
+        477700,
+        -146550,
+        478300
+      ],
+      "anchor_xz": [
+        -146825.0,
+        478000.0
+      ],
+      "tiles": [
+        [
+          105,
+          1355
+        ],
+        [
+          105,
+          1356
+        ],
+        [
+          106,
+          1355
+        ],
+        [
+          106,
+          1356
+        ]
+      ],
+      "hero_landmarks": [
+        "Hirschengraben Tram Hub",
+        "Monbijoustrasse",
+        "Kocherpark",
+        "Taubenhalde"
+      ],
+      "buildings": 208,
+      "arcades": 13,
+      "fountains": 2,
+      "trees": 0,
+      "walks_covering": [
+        4,
+        5,
+        16,
+        20,
+        41,
+        56,
+        60,
+        76,
+        80
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 596
+    },
+    {
+      "id": "BN-008",
+      "name": "Mattequartier South, Thunplatz & Muristalden West",
+      "tier": 1,
+      "bbox": [
+        -145600,
+        477700,
+        -144900,
+        478300
+      ],
+      "anchor_xz": [
+        -145250.0,
+        478000.0
+      ],
+      "tiles": [
+        [
+          108,
+          1355
+        ],
+        [
+          108,
+          1356
+        ],
+        [
+          109,
+          1355
+        ],
+        [
+          109,
+          1356
+        ],
+        [
+          110,
+          1355
+        ],
+        [
+          110,
+          1356
+        ]
+      ],
+      "hero_landmarks": [
+        "Thunplatz Roundabout",
+        "Kirchenfeld Villas",
+        "Aare Riverfront South",
+        "Muristalden Tram Corridor"
+      ],
+      "buildings": 547,
+      "arcades": 16,
+      "fountains": 1,
+      "trees": 0,
+      "walks_covering": [
+        18,
+        22,
+        23,
+        28,
+        33,
+        34,
+        37,
+        45,
+        54,
+        66,
+        70,
+        77,
+        88
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 327
+    },
+    {
+      "id": "BN-009",
+      "name": "Kornhausbruecke, Viktoriaplatz & Altenberg",
+      "tier": 1,
+      "bbox": [
+        -146250,
+        476700,
+        -145600,
+        477250
+      ],
+      "anchor_xz": [
+        -145925.0,
+        476975.0
+      ],
+      "tiles": [
+        [
+          107,
+          1353
+        ],
+        [
+          107,
+          1354
+        ],
+        [
+          108,
+          1353
+        ],
+        [
+          108,
+          1354
+        ]
+      ],
+      "hero_landmarks": [
+        "Kornhausbruecke Steel Arch",
+        "Altenbergsteg",
+        "Viktoriaplatz",
+        "Rabbental Hillside"
+      ],
+      "buildings": 302,
+      "arcades": 10,
+      "fountains": 2,
+      "trees": 0,
+      "walks_covering": [
+        3,
+        11,
+        12,
+        14,
+        24,
+        35,
+        37,
+        39,
+        47,
+        50,
+        58,
+        74,
+        105
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 420
+    },
+    {
+      "id": "BN-010",
+      "name": "Lorrainebruecke, Lorraine & Schuetzenmatte",
+      "tier": 1,
+      "bbox": [
+        -146550,
+        476700,
+        -146250,
+        477250
+      ],
+      "anchor_xz": [
+        -146400.0,
+        476975.0
+      ],
+      "tiles": [
+        [
+          106,
+          1353
+        ],
+        [
+          106,
+          1354
+        ],
+        [
+          107,
+          1353
+        ],
+        [
+          107,
+          1354
+        ]
+      ],
+      "hero_landmarks": [
+        "Lorrainebruecke Concrete Arch",
+        "Reitschule Schuetzenmatte",
+        "Lorraine Quarter",
+        "Aare Loop North"
+      ],
+      "buildings": 72,
+      "arcades": 8,
+      "fountains": 3,
+      "trees": 0,
+      "walks_covering": [
+        3,
+        6,
+        24,
+        39,
+        47,
+        50,
+        58,
+        74
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 104
+    },
+    {
+      "id": "BN-011",
+      "name": "Laenggasse South, University & Grosse Schanze",
+      "tier": 1,
+      "bbox": [
+        -147100,
+        476700,
+        -146550,
+        477250
+      ],
+      "anchor_xz": [
+        -146825.0,
+        476975.0
+      ],
+      "tiles": [
+        [
+          105,
+          1353
+        ],
+        [
+          105,
+          1354
+        ],
+        [
+          106,
+          1353
+        ],
+        [
+          106,
+          1354
+        ]
+      ],
+      "hero_landmarks": [
+        "University of Bern Main Building",
+        "Grosse Schanze Terrace",
+        "Schanzenbruecke",
+        "Laenggassstrasse"
+      ],
+      "buildings": 255,
+      "arcades": 17,
+      "fountains": 3,
+      "trees": 0,
+      "walks_covering": [
+        6,
+        25,
+        31,
+        39,
+        50,
+        52,
+        53,
+        56,
+        65,
+        85
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 200
+    },
+    {
+      "id": "BN-012",
+      "name": "Rosengarten, Aargauerstalden & Obstberg North",
+      "tier": 1,
+      "bbox": [
+        -145600,
+        476700,
+        -144900,
+        477250
+      ],
+      "anchor_xz": [
+        -145250.0,
+        476975.0
+      ],
+      "tiles": [
+        [
+          108,
+          1353
+        ],
+        [
+          108,
+          1354
+        ],
+        [
+          109,
+          1353
+        ],
+        [
+          109,
+          1354
+        ],
+        [
+          110,
+          1353
+        ],
+        [
+          110,
+          1354
+        ]
+      ],
+      "hero_landmarks": [
+        "Rosengarten Panoramic Park",
+        "Aargauerstalden Retaining Wall",
+        "Schosshalde West",
+        "Obstberg"
+      ],
+      "buildings": 287,
+      "arcades": 15,
+      "fountains": 6,
+      "trees": 0,
+      "walks_covering": [
+        14,
+        23,
+        24,
+        35,
+        36,
+        37,
+        43,
+        45,
+        47,
+        74,
+        88,
+        105
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 693
+    },
+    {
+      "id": "BN-013",
+      "name": "Laenggasse West & Neufeld",
+      "tier": 2,
+      "bbox": [
+        -148300,
+        475500,
+        -147100,
+        476700
+      ],
+      "anchor_xz": [
+        -147700.0,
+        476100.0
+      ],
+      "tiles": [
+        [
+          103,
+          1351
+        ],
+        [
+          103,
+          1352
+        ],
+        [
+          103,
+          1353
+        ],
+        [
+          104,
+          1351
+        ],
+        [
+          104,
+          1352
+        ],
+        [
+          104,
+          1353
+        ],
+        [
+          105,
+          1351
+        ],
+        [
+          105,
+          1352
+        ],
+        [
+          105,
+          1353
+        ]
+      ],
+      "hero_landmarks": [
+        "Neufeld Stadium",
+        "L\u00e4nggasse"
+      ],
+      "buildings": 679,
+      "arcades": 45,
+      "fountains": 4,
+      "trees": 0,
+      "walks_covering": [
+        6,
+        25,
+        31,
+        39,
+        42,
+        52,
+        55,
+        62,
+        65,
+        84,
+        98
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 949
+    },
+    {
+      "id": "BN-014",
+      "name": "Inselspital, Muesmatt & Bierhuebeli",
+      "tier": 2,
+      "bbox": [
+        -148300,
+        476700,
+        -147100,
+        477700
+      ],
+      "anchor_xz": [
+        -147700.0,
+        477200.0
+      ],
+      "tiles": [
+        [
+          103,
+          1353
+        ],
+        [
+          103,
+          1354
+        ],
+        [
+          103,
+          1355
+        ],
+        [
+          104,
+          1353
+        ],
+        [
+          104,
+          1354
+        ],
+        [
+          104,
+          1355
+        ],
+        [
+          105,
+          1353
+        ],
+        [
+          105,
+          1354
+        ],
+        [
+          105,
+          1355
+        ]
+      ],
+      "hero_landmarks": [
+        "Inselspital Medical Campus",
+        "Bremgartenstrasse"
+      ],
+      "buildings": 923,
+      "arcades": 61,
+      "fountains": 9,
+      "trees": 0,
+      "walks_covering": [
+        1,
+        4,
+        25,
+        30,
+        31,
+        39,
+        42,
+        44,
+        49,
+        52,
+        53,
+        55,
+        60,
+        63,
+        76,
+        84,
+        85,
+        99,
+        106
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 1515
+    },
+    {
+      "id": "BN-015",
+      "name": "Holligen & Europaplatz East",
+      "tier": 2,
+      "bbox": [
+        -148300,
+        477700,
+        -147100,
+        478700
+      ],
+      "anchor_xz": [
+        -147700.0,
+        478200.0
+      ],
+      "tiles": [
+        [
+          103,
+          1355
+        ],
+        [
+          103,
+          1356
+        ],
+        [
+          103,
+          1357
+        ],
+        [
+          104,
+          1355
+        ],
+        [
+          104,
+          1356
+        ],
+        [
+          104,
+          1357
+        ],
+        [
+          105,
+          1355
+        ],
+        [
+          105,
+          1356
+        ],
+        [
+          105,
+          1357
+        ]
+      ],
+      "hero_landmarks": [
+        "Steigerhubel",
+        "Holligenstrasse"
+      ],
+      "buildings": 1676,
+      "arcades": 32,
+      "fountains": 12,
+      "trees": 0,
+      "walks_covering": [
+        1,
+        10,
+        20,
+        38,
+        41,
+        44,
+        49,
+        56,
+        57,
+        60,
+        68,
+        76,
+        79,
+        81,
+        89,
+        96,
+        99,
+        100,
+        106
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 954
+    },
+    {
+      "id": "BN-016",
+      "name": "Fischermaetteli & Weissenbuehl West",
+      "tier": 2,
+      "bbox": [
+        -148300,
+        478700,
+        -147100,
+        479700
+      ],
+      "anchor_xz": [
+        -147700.0,
+        479200.0
+      ],
+      "tiles": [
+        [
+          103,
+          1357
+        ],
+        [
+          103,
+          1358
+        ],
+        [
+          103,
+          1359
+        ],
+        [
+          104,
+          1357
+        ],
+        [
+          104,
+          1358
+        ],
+        [
+          104,
+          1359
+        ],
+        [
+          105,
+          1357
+        ],
+        [
+          105,
+          1358
+        ],
+        [
+          105,
+          1359
+        ]
+      ],
+      "hero_landmarks": [
+        "Tram 6 Terminus",
+        "Weissenstein"
+      ],
+      "buildings": 282,
+      "arcades": 9,
+      "fountains": 3,
+      "trees": 0,
+      "walks_covering": [
+        20,
+        38,
+        57,
+        68,
+        79,
+        96
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 142
+    },
+    {
+      "id": "BN-017",
+      "name": "Far West Bremgartenwald & Weyermannshaus",
+      "tier": 3,
+      "bbox": [
+        -149700,
+        475500,
+        -148300,
+        477500
+      ],
+      "anchor_xz": [
+        -149000.0,
+        476500.0
+      ],
+      "tiles": [
+        [
+          100,
+          1351
+        ],
+        [
+          100,
+          1352
+        ],
+        [
+          100,
+          1353
+        ],
+        [
+          100,
+          1354
+        ],
+        [
+          100,
+          1355
+        ],
+        [
+          101,
+          1351
+        ],
+        [
+          101,
+          1352
+        ],
+        [
+          101,
+          1353
+        ],
+        [
+          101,
+          1354
+        ],
+        [
+          101,
+          1355
+        ],
+        [
+          102,
+          1351
+        ],
+        [
+          102,
+          1352
+        ],
+        [
+          102,
+          1353
+        ],
+        [
+          102,
+          1354
+        ],
+        [
+          102,
+          1355
+        ],
+        [
+          103,
+          1351
+        ],
+        [
+          103,
+          1352
+        ],
+        [
+          103,
+          1353
+        ],
+        [
+          103,
+          1354
+        ],
+        [
+          103,
+          1355
+        ]
+      ],
+      "hero_landmarks": [
+        "Weyermannshaus",
+        "Ausserholligen"
+      ],
+      "buildings": 108,
+      "arcades": 21,
+      "fountains": 0,
+      "trees": 0,
+      "walks_covering": [
+        30,
+        63,
+        84,
+        98,
+        99,
+        103
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 890
+    },
+    {
+      "id": "BN-018",
+      "name": "Far West Ausserholligen & Europaplatz",
+      "tier": 3,
+      "bbox": [
+        -149700,
+        477500,
+        -148300,
+        479700
+      ],
+      "anchor_xz": [
+        -149000.0,
+        478600.0
+      ],
+      "tiles": [
+        [
+          100,
+          1355
+        ],
+        [
+          100,
+          1356
+        ],
+        [
+          100,
+          1357
+        ],
+        [
+          100,
+          1358
+        ],
+        [
+          100,
+          1359
+        ],
+        [
+          101,
+          1355
+        ],
+        [
+          101,
+          1356
+        ],
+        [
+          101,
+          1357
+        ],
+        [
+          101,
+          1358
+        ],
+        [
+          101,
+          1359
+        ],
+        [
+          102,
+          1355
+        ],
+        [
+          102,
+          1356
+        ],
+        [
+          102,
+          1357
+        ],
+        [
+          102,
+          1358
+        ],
+        [
+          102,
+          1359
+        ],
+        [
+          103,
+          1355
+        ],
+        [
+          103,
+          1356
+        ],
+        [
+          103,
+          1357
+        ],
+        [
+          103,
+          1358
+        ],
+        [
+          103,
+          1359
+        ]
+      ],
+      "hero_landmarks": [
+        "Europaplatz Bern",
+        "Holligen West"
+      ],
+      "buildings": 839,
+      "arcades": 49,
+      "fountains": 7,
+      "trees": 0,
+      "walks_covering": [
+        1,
+        10,
+        30,
+        31,
+        38,
+        44,
+        61,
+        63,
+        68,
+        84,
+        89,
+        99
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 1314
+    },
+    {
+      "id": "BN-019",
+      "name": "Monbijou South, Sulgenbach & Weissenbuehl",
+      "tier": 2,
+      "bbox": [
+        -147100,
+        478300,
+        -146000,
+        479700
+      ],
+      "anchor_xz": [
+        -146550.0,
+        479000.0
+      ],
+      "tiles": [
+        [
+          105,
+          1356
+        ],
+        [
+          105,
+          1357
+        ],
+        [
+          105,
+          1358
+        ],
+        [
+          105,
+          1359
+        ],
+        [
+          106,
+          1356
+        ],
+        [
+          106,
+          1357
+        ],
+        [
+          106,
+          1358
+        ],
+        [
+          106,
+          1359
+        ],
+        [
+          107,
+          1356
+        ],
+        [
+          107,
+          1357
+        ],
+        [
+          107,
+          1358
+        ],
+        [
+          107,
+          1359
+        ],
+        [
+          108,
+          1356
+        ],
+        [
+          108,
+          1357
+        ],
+        [
+          108,
+          1358
+        ],
+        [
+          108,
+          1359
+        ]
+      ],
+      "hero_landmarks": [
+        "Eigerplatz",
+        "Weissenbuehl"
+      ],
+      "buildings": 836,
+      "arcades": 28,
+      "fountains": 3,
+      "trees": 0,
+      "walks_covering": [
+        2,
+        4,
+        5,
+        8,
+        16,
+        20,
+        22,
+        28,
+        40,
+        41,
+        46,
+        54,
+        56,
+        57,
+        60,
+        81,
+        82,
+        86,
+        93
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 832
+    },
+    {
+      "id": "BN-020",
+      "name": "Kirchenfeld South, Marzili & Daehlhoelzli",
+      "tier": 2,
+      "bbox": [
+        -146000,
+        478300,
+        -144900,
+        479700
+      ],
+      "anchor_xz": [
+        -145450.0,
+        479000.0
+      ],
+      "tiles": [
+        [
+          108,
+          1356
+        ],
+        [
+          108,
+          1357
+        ],
+        [
+          108,
+          1358
+        ],
+        [
+          108,
+          1359
+        ],
+        [
+          109,
+          1356
+        ],
+        [
+          109,
+          1357
+        ],
+        [
+          109,
+          1358
+        ],
+        [
+          109,
+          1359
+        ],
+        [
+          110,
+          1356
+        ],
+        [
+          110,
+          1357
+        ],
+        [
+          110,
+          1358
+        ],
+        [
+          110,
+          1359
+        ]
+      ],
+      "hero_landmarks": [
+        "Tierpark Daehlhoelzli",
+        "Elfenau West"
+      ],
+      "buildings": 288,
+      "arcades": 18,
+      "fountains": 2,
+      "trees": 0,
+      "walks_covering": [
+        18,
+        22,
+        28,
+        34,
+        45,
+        46,
+        54,
+        77,
+        86,
+        93
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 511
+    },
+    {
+      "id": "BN-021",
+      "name": "Breitenrain East, Wankdorf South & Guisanplatz",
+      "tier": 2,
+      "bbox": [
+        -144900,
+        475500,
+        -143700,
+        476700
+      ],
+      "anchor_xz": [
+        -144300.0,
+        476100.0
+      ],
+      "tiles": [
+        [
+          110,
+          1351
+        ],
+        [
+          110,
+          1352
+        ],
+        [
+          110,
+          1353
+        ],
+        [
+          111,
+          1351
+        ],
+        [
+          111,
+          1352
+        ],
+        [
+          111,
+          1353
+        ],
+        [
+          112,
+          1351
+        ],
+        [
+          112,
+          1352
+        ],
+        [
+          112,
+          1353
+        ]
+      ],
+      "hero_landmarks": [
+        "Guisanplatz",
+        "BEA Expo"
+      ],
+      "buildings": 376,
+      "arcades": 58,
+      "fountains": 0,
+      "trees": 0,
+      "walks_covering": [
+        17,
+        22,
+        27,
+        36,
+        43,
+        48,
+        64,
+        74,
+        75,
+        83,
+        87,
+        102,
+        105
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 840
+    },
+    {
+      "id": "BN-022",
+      "name": "Schosshalde & Zentrum Paul Klee West",
+      "tier": 2,
+      "bbox": [
+        -144900,
+        476700,
+        -143700,
+        477700
+      ],
+      "anchor_xz": [
+        -144300.0,
+        477200.0
+      ],
+      "tiles": [
+        [
+          110,
+          1353
+        ],
+        [
+          110,
+          1354
+        ],
+        [
+          110,
+          1355
+        ],
+        [
+          111,
+          1353
+        ],
+        [
+          111,
+          1354
+        ],
+        [
+          111,
+          1355
+        ],
+        [
+          112,
+          1353
+        ],
+        [
+          112,
+          1354
+        ],
+        [
+          112,
+          1355
+        ]
+      ],
+      "hero_landmarks": [
+        "Schosshaldenfriedhof",
+        "Ostring North"
+      ],
+      "buildings": 647,
+      "arcades": 35,
+      "fountains": 0,
+      "trees": 0,
+      "walks_covering": [
+        22,
+        23,
+        33,
+        43,
+        45,
+        59,
+        70,
+        74,
+        78,
+        87,
+        88,
+        91,
+        92
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 1644
+    },
+    {
+      "id": "BN-023",
+      "name": "Ostring, Murifeld & Walk 106 Corridor",
+      "tier": 2,
+      "bbox": [
+        -144900,
+        477700,
+        -143700,
+        478700
+      ],
+      "anchor_xz": [
+        -144300.0,
+        478200.0
+      ],
+      "tiles": [
+        [
+          110,
+          1355
+        ],
+        [
+          110,
+          1356
+        ],
+        [
+          110,
+          1357
+        ],
+        [
+          111,
+          1355
+        ],
+        [
+          111,
+          1356
+        ],
+        [
+          111,
+          1357
+        ],
+        [
+          112,
+          1355
+        ],
+        [
+          112,
+          1356
+        ],
+        [
+          112,
+          1357
+        ]
+      ],
+      "hero_landmarks": [
+        "Ostring Tram",
+        "Muristrasse",
+        "Freudenbergplatz"
+      ],
+      "buildings": 1148,
+      "arcades": 45,
+      "fountains": 4,
+      "trees": 0,
+      "walks_covering": [
+        18,
+        22,
+        33,
+        34,
+        45,
+        70,
+        71,
+        77,
+        78,
+        88,
+        90,
+        91
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 1074
+    },
+    {
+      "id": "BN-024",
+      "name": "Elfenau, Brunnadern & Muri Border",
+      "tier": 2,
+      "bbox": [
+        -144900,
+        478700,
+        -143700,
+        479700
+      ],
+      "anchor_xz": [
+        -144300.0,
+        479200.0
+      ],
+      "tiles": [
+        [
+          110,
+          1357
+        ],
+        [
+          110,
+          1358
+        ],
+        [
+          110,
+          1359
+        ],
+        [
+          111,
+          1357
+        ],
+        [
+          111,
+          1358
+        ],
+        [
+          111,
+          1359
+        ],
+        [
+          112,
+          1357
+        ],
+        [
+          112,
+          1358
+        ],
+        [
+          112,
+          1359
+        ]
+      ],
+      "hero_landmarks": [
+        "Elfenau Park",
+        "Muri Tram 6"
+      ],
+      "buildings": 530,
+      "arcades": 17,
+      "fountains": 3,
+      "trees": 0,
+      "walks_covering": [
+        18,
+        45,
+        77,
+        90,
+        91,
+        106
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 465
+    },
+    {
+      "id": "BN-025",
+      "name": "Wankdorf East & Ostermundigen Border North",
+      "tier": 3,
+      "bbox": [
+        -143700,
+        475500,
+        -142300,
+        477200
+      ],
+      "anchor_xz": [
+        -143000.0,
+        476350.0
+      ],
+      "tiles": [
+        [
+          112,
+          1351
+        ],
+        [
+          112,
+          1352
+        ],
+        [
+          112,
+          1353
+        ],
+        [
+          112,
+          1354
+        ],
+        [
+          113,
+          1351
+        ],
+        [
+          113,
+          1352
+        ],
+        [
+          113,
+          1353
+        ],
+        [
+          113,
+          1354
+        ],
+        [
+          114,
+          1351
+        ],
+        [
+          114,
+          1352
+        ],
+        [
+          114,
+          1353
+        ],
+        [
+          114,
+          1354
+        ],
+        [
+          115,
+          1351
+        ],
+        [
+          115,
+          1352
+        ],
+        [
+          115,
+          1353
+        ],
+        [
+          115,
+          1354
+        ]
+      ],
+      "hero_landmarks": [
+        "Wankdorf East",
+        "Schermen"
+      ],
+      "buildings": 42,
+      "arcades": 3,
+      "fountains": 0,
+      "trees": 0,
+      "walks_covering": [
+        17,
+        83,
+        87,
+        92,
+        102
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 75
+    },
+    {
+      "id": "BN-026",
+      "name": "Zentrum Paul Klee, Wittigkofen & Saali",
+      "tier": 3,
+      "bbox": [
+        -143700,
+        477200,
+        -142300,
+        479700
+      ],
+      "anchor_xz": [
+        -143000.0,
+        478450.0
+      ],
+      "tiles": [
+        [
+          112,
+          1354
+        ],
+        [
+          112,
+          1355
+        ],
+        [
+          112,
+          1356
+        ],
+        [
+          112,
+          1357
+        ],
+        [
+          112,
+          1358
+        ],
+        [
+          112,
+          1359
+        ],
+        [
+          113,
+          1354
+        ],
+        [
+          113,
+          1355
+        ],
+        [
+          113,
+          1356
+        ],
+        [
+          113,
+          1357
+        ],
+        [
+          113,
+          1358
+        ],
+        [
+          113,
+          1359
+        ],
+        [
+          114,
+          1354
+        ],
+        [
+          114,
+          1355
+        ],
+        [
+          114,
+          1356
+        ],
+        [
+          114,
+          1357
+        ],
+        [
+          114,
+          1358
+        ],
+        [
+          114,
+          1359
+        ],
+        [
+          115,
+          1354
+        ],
+        [
+          115,
+          1355
+        ],
+        [
+          115,
+          1356
+        ],
+        [
+          115,
+          1357
+        ],
+        [
+          115,
+          1358
+        ],
+        [
+          115,
+          1359
+        ]
+      ],
+      "hero_landmarks": [
+        "Zentrum Paul Klee",
+        "Wittigkofen",
+        "Saali Tram 8"
+      ],
+      "buildings": 204,
+      "arcades": 13,
+      "fountains": 0,
+      "trees": 0,
+      "walks_covering": [
+        33,
+        71,
+        91,
+        92,
+        101
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 224
+    },
+    {
+      "id": "BN-027",
+      "name": "Felsenau, Engehalde & Tiefenau South",
+      "tier": 2,
+      "bbox": [
+        -147100,
+        475500,
+        -146000,
+        476700
+      ],
+      "anchor_xz": [
+        -146550.0,
+        476100.0
+      ],
+      "tiles": [
+        [
+          105,
+          1351
+        ],
+        [
+          105,
+          1352
+        ],
+        [
+          105,
+          1353
+        ],
+        [
+          106,
+          1351
+        ],
+        [
+          106,
+          1352
+        ],
+        [
+          106,
+          1353
+        ],
+        [
+          107,
+          1351
+        ],
+        [
+          107,
+          1352
+        ],
+        [
+          107,
+          1353
+        ],
+        [
+          108,
+          1351
+        ],
+        [
+          108,
+          1352
+        ],
+        [
+          108,
+          1353
+        ]
+      ],
+      "hero_landmarks": [
+        "Tiefenaubruecke South",
+        "Rossfeld"
+      ],
+      "buildings": 1093,
+      "arcades": 41,
+      "fountains": 3,
+      "trees": 0,
+      "walks_covering": [
+        3,
+        6,
+        7,
+        8,
+        9,
+        13,
+        14,
+        15,
+        19,
+        21,
+        24,
+        25,
+        26,
+        27,
+        29,
+        32,
+        35,
+        39,
+        42,
+        47,
+        51,
+        52,
+        62,
+        65,
+        74
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 1318
+    },
+    {
+      "id": "BN-028",
+      "name": "Breitenrainplatz, Spitalacker & Wyler",
+      "tier": 2,
+      "bbox": [
+        -146000,
+        475500,
+        -144900,
+        476700
+      ],
+      "anchor_xz": [
+        -145450.0,
+        476100.0
+      ],
+      "tiles": [
+        [
+          108,
+          1351
+        ],
+        [
+          108,
+          1352
+        ],
+        [
+          108,
+          1353
+        ],
+        [
+          109,
+          1351
+        ],
+        [
+          109,
+          1352
+        ],
+        [
+          109,
+          1353
+        ],
+        [
+          110,
+          1351
+        ],
+        [
+          110,
+          1352
+        ],
+        [
+          110,
+          1353
+        ]
+      ],
+      "hero_landmarks": [
+        "Breitenrainplatz",
+        "Spitalacker",
+        "Wylerpark"
+      ],
+      "buildings": 1451,
+      "arcades": 48,
+      "fountains": 7,
+      "trees": 0,
+      "walks_covering": [
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        19,
+        21,
+        22,
+        23,
+        26,
+        27,
+        29,
+        32,
+        35,
+        36,
+        37,
+        43,
+        48,
+        64,
+        73,
+        74,
+        75,
+        105
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 1570
+    },
+    {
+      "id": "BN-029",
+      "name": "Engehalbinsel & Tiefenau North",
+      "tier": 3,
+      "bbox": [
+        -147100,
+        472500,
+        -145500,
+        475500
+      ],
+      "anchor_xz": [
+        -146300.0,
+        474000.0
+      ],
+      "tiles": [
+        [
+          105,
+          1345
+        ],
+        [
+          105,
+          1346
+        ],
+        [
+          105,
+          1347
+        ],
+        [
+          105,
+          1348
+        ],
+        [
+          105,
+          1349
+        ],
+        [
+          105,
+          1350
+        ],
+        [
+          105,
+          1351
+        ],
+        [
+          106,
+          1345
+        ],
+        [
+          106,
+          1346
+        ],
+        [
+          106,
+          1347
+        ],
+        [
+          106,
+          1348
+        ],
+        [
+          106,
+          1349
+        ],
+        [
+          106,
+          1350
+        ],
+        [
+          106,
+          1351
+        ],
+        [
+          107,
+          1345
+        ],
+        [
+          107,
+          1346
+        ],
+        [
+          107,
+          1347
+        ],
+        [
+          107,
+          1348
+        ],
+        [
+          107,
+          1349
+        ],
+        [
+          107,
+          1350
+        ],
+        [
+          107,
+          1351
+        ],
+        [
+          108,
+          1345
+        ],
+        [
+          108,
+          1346
+        ],
+        [
+          108,
+          1347
+        ],
+        [
+          108,
+          1348
+        ],
+        [
+          108,
+          1349
+        ],
+        [
+          108,
+          1350
+        ],
+        [
+          108,
+          1351
+        ],
+        [
+          109,
+          1345
+        ],
+        [
+          109,
+          1346
+        ],
+        [
+          109,
+          1347
+        ],
+        [
+          109,
+          1348
+        ],
+        [
+          109,
+          1349
+        ],
+        [
+          109,
+          1350
+        ],
+        [
+          109,
+          1351
+        ]
+      ],
+      "hero_landmarks": [
+        "Tiefenau",
+        "Engehalbinsel"
+      ],
+      "buildings": 934,
+      "arcades": 34,
+      "fountains": 5,
+      "trees": 0,
+      "walks_covering": [
+        19,
+        21,
+        51,
+        62,
+        64,
+        65,
+        67,
+        69,
+        94,
+        97,
+        104,
+        107
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 711
+    },
+    {
+      "id": "BN-030",
+      "name": "Wankdorf Stadium, Wylerfeld & Worblaufen South",
+      "tier": 2,
+      "bbox": [
+        -145500,
+        474300,
+        -143700,
+        475500
+      ],
+      "anchor_xz": [
+        -144600.0,
+        474900.0
+      ],
+      "tiles": [
+        [
+          109,
+          1348
+        ],
+        [
+          109,
+          1349
+        ],
+        [
+          109,
+          1350
+        ],
+        [
+          109,
+          1351
+        ],
+        [
+          110,
+          1348
+        ],
+        [
+          110,
+          1349
+        ],
+        [
+          110,
+          1350
+        ],
+        [
+          110,
+          1351
+        ],
+        [
+          111,
+          1348
+        ],
+        [
+          111,
+          1349
+        ],
+        [
+          111,
+          1350
+        ],
+        [
+          111,
+          1351
+        ],
+        [
+          112,
+          1348
+        ],
+        [
+          112,
+          1349
+        ],
+        [
+          112,
+          1350
+        ],
+        [
+          112,
+          1351
+        ]
+      ],
+      "hero_landmarks": [
+        "Stadion Wankdorf",
+        "Wankdorf Bahnhof"
+      ],
+      "buildings": 236,
+      "arcades": 29,
+      "fountains": 8,
+      "trees": 0,
+      "walks_covering": [
+        21,
+        64,
+        67,
+        69,
+        75,
+        83,
+        102
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 427
+    },
+    {
+      "id": "BN-031",
+      "name": "North Bern Worblaufen & Ittigen Border",
+      "tier": 3,
+      "bbox": [
+        -145500,
+        472500,
+        -143700,
+        474300
+      ],
+      "anchor_xz": [
+        -144600.0,
+        473400.0
+      ],
+      "tiles": [
+        [
+          109,
+          1345
+        ],
+        [
+          109,
+          1346
+        ],
+        [
+          109,
+          1347
+        ],
+        [
+          109,
+          1348
+        ],
+        [
+          110,
+          1345
+        ],
+        [
+          110,
+          1346
+        ],
+        [
+          110,
+          1347
+        ],
+        [
+          110,
+          1348
+        ],
+        [
+          111,
+          1345
+        ],
+        [
+          111,
+          1346
+        ],
+        [
+          111,
+          1347
+        ],
+        [
+          111,
+          1348
+        ],
+        [
+          112,
+          1345
+        ],
+        [
+          112,
+          1346
+        ],
+        [
+          112,
+          1347
+        ],
+        [
+          112,
+          1348
+        ]
+      ],
+      "hero_landmarks": [
+        "Wylerholz",
+        "Aare North"
+      ],
+      "buildings": 0,
+      "arcades": 0,
+      "fountains": 0,
+      "trees": 0,
+      "walks_covering": [
+        69
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 0
+    },
+    {
+      "id": "BN-032",
+      "name": "Far Northeast Wankdorf Industrial",
+      "tier": 3,
+      "bbox": [
+        -143700,
+        472500,
+        -142300,
+        475500
+      ],
+      "anchor_xz": [
+        -143000.0,
+        474000.0
+      ],
+      "tiles": [
+        [
+          112,
+          1345
+        ],
+        [
+          112,
+          1346
+        ],
+        [
+          112,
+          1347
+        ],
+        [
+          112,
+          1348
+        ],
+        [
+          112,
+          1349
+        ],
+        [
+          112,
+          1350
+        ],
+        [
+          112,
+          1351
+        ],
+        [
+          113,
+          1345
+        ],
+        [
+          113,
+          1346
+        ],
+        [
+          113,
+          1347
+        ],
+        [
+          113,
+          1348
+        ],
+        [
+          113,
+          1349
+        ],
+        [
+          113,
+          1350
+        ],
+        [
+          113,
+          1351
+        ],
+        [
+          114,
+          1345
+        ],
+        [
+          114,
+          1346
+        ],
+        [
+          114,
+          1347
+        ],
+        [
+          114,
+          1348
+        ],
+        [
+          114,
+          1349
+        ],
+        [
+          114,
+          1350
+        ],
+        [
+          114,
+          1351
+        ],
+        [
+          115,
+          1345
+        ],
+        [
+          115,
+          1346
+        ],
+        [
+          115,
+          1347
+        ],
+        [
+          115,
+          1348
+        ],
+        [
+          115,
+          1349
+        ],
+        [
+          115,
+          1350
+        ],
+        [
+          115,
+          1351
+        ]
+      ],
+      "hero_landmarks": [
+        "Wankdorf Industrial"
+      ],
+      "buildings": 20,
+      "arcades": 0,
+      "fountains": 0,
+      "trees": 0,
+      "walks_covering": [
+        83
+      ],
+      "aerial_ok": true,
+      "status": "pending",
+      "cycle": 0,
+      "qa_score": 0.0,
+      "tree_count": 0
+    }
+  ]
+}

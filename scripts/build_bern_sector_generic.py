@@ -379,6 +379,7 @@ def build_sector(
                     sector_bbox=sub_bbox,
                     max_mib=max_mib,
                     radius=max(420.0 if tier == 1 else 360.0, sub_radius),
+                    avoid_masks=hero_masks,
                 )
             except AssertionError as exc:
                 if len(sub_blds) > 4:

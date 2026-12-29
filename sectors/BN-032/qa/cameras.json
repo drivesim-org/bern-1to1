@@ -1,0 +1,148 @@
+{
+  "sector_id": "BN-032",
+  "sector_name": "Far Northeast Wankdorf Industrial",
+  "matched_video_frames": 0,
+  "selected_video_refs": 0,
+  "shots": [
+    {
+      "name": "BN-032_street_00",
+      "out": "BN-032_street_00.jpg",
+      "pos": [
+        -142976.0,
+        597.25,
+        474000.0
+      ],
+      "target": [
+        -143000.0,
+        598.24,
+        474000.0
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -142976.0,
+      "py": 597.25,
+      "pz": 474000.0,
+      "yawDeg": 270.0
+    },
+    {
+      "name": "BN-032_street_01",
+      "out": "BN-032_street_01.jpg",
+      "pos": [
+        -143567.65,
+        561.8,
+        475469.3
+      ],
+      "target": [
+        -143567.67,
+        564.7,
+        475445.3
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -143567.65,
+      "py": 561.8,
+      "pz": 475469.3,
+      "yawDeg": 360.0
+    },
+    {
+      "name": "BN-032_street_02",
+      "out": "BN-032_street_02.jpg",
+      "pos": [
+        -143462.26,
+        567.65,
+        475301.17
+      ],
+      "target": [
+        -143431.37,
+        569.14,
+        475317.76
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -143462.26,
+      "py": 567.65,
+      "pz": 475301.17,
+      "yawDeg": 118.2
+    },
+    {
+      "name": "BN-032_aerial_se",
+      "out": "BN-032_aerial_se.jpg",
+      "pos": [
+        -141769.63,
+        1673.24,
+        472769.63
+      ],
+      "target": [
+        -143000.0,
+        601.24,
+        474000.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -141769.63,
+      "py": 1673.24,
+      "pz": 472769.63,
+      "yawDeg": 225.0
+    },
+    {
+      "name": "BN-032_aerial_nw",
+      "out": "BN-032_aerial_nw.jpg",
+      "pos": [
+        -144230.37,
+        1673.24,
+        475230.37
+      ],
+      "target": [
+        -143000.0,
+        601.24,
+        474000.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -144230.37,
+      "py": 1673.24,
+      "pz": 475230.37,
+      "yawDeg": 45.0
+    },
+    {
+      "name": "BN-032_night_qa",
+      "out": "BN-032_night_qa.jpg",
+      "pos": [
+        -142976.0,
+        597.25,
+        474000.0
+      ],
+      "target": [
+        -143000.0,
+        598.24,
+        474000.0
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 22.5,
+      "px": -142976.0,
+      "py": 597.25,
+      "pz": 474000.0,
+      "yawDeg": 270.0
+    }
+  ]
+}

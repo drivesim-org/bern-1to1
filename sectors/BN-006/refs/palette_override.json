@@ -1,0 +1,148 @@
+{
+  "sector_id": "BN-006",
+  "description": "Video-calibrated warm ochre/cream/sandstone palettes for BN-006 (Walk 106 Kirchenfeld/Helvetiastrasse corridor, Helvetiaplatz, Casinoplatz approach, Dalmaziquai) plus Swiss yellow crosswalks, yellow bike lanes, and Aare retaining walls strictly inside sector bbox.",
+  "by_id": {
+    "2243517": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGrey"
+    },
+    "504012265": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGreen"
+    },
+    "1236003": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen"
+    },
+    "1236117": {
+      "wall_mat": "BernPlasterOchre",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGrey"
+    },
+    "1236116": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGrey"
+    },
+    "1235846": {
+      "wall_mat": "BernPlasterOchre",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGreen"
+    },
+    "1235856": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterRed"
+    },
+    "1235842": {
+      "wall_mat": "BernPlasterOchre",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGrey"
+    }
+  },
+  "by_street": {
+    "helvetiastrasse": {
+      "wall_mat": "BernPlasterOchre",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGrey"
+    },
+    "kirchenfeldstr": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGreen"
+    },
+    "thunstr": {
+      "wall_mat": "BernPlasterOchre",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGrey"
+    },
+    "marienstr": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen"
+    },
+    "dalmaziquai": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGrey"
+    },
+    "museumstr": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGreen"
+    },
+    "bernastr": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGreen"
+    }
+  },
+  "crosswalks": [
+    {"x": -145988.0, "z": 477952.0, "yaw_deg": 85.0, "width": 7.6, "length": 3.4},
+    {"x": -145962.0, "z": 477934.0, "yaw_deg": 12.0, "width": 7.8, "length": 3.4},
+    {"x": -145930.0, "z": 477906.0, "yaw_deg": 32.0, "width": 7.4, "length": 3.2},
+    {"x": -145940.0, "z": 478018.0, "yaw_deg": 6.0, "width": 7.2, "length": 3.2},
+    {"x": -146072.0, "z": 477906.0, "yaw_deg": 175.0, "width": 7.6, "length": 3.4},
+    {"x": -145878.0, "z": 478064.0, "yaw_deg": 98.0, "width": 7.4, "length": 3.2}
+  ],
+  "bike_lanes": [
+    {"pts": [[-145696.0, 478298.0], [-145748.0, 478284.0], [-145804.0, 478260.0], [-145850.0, 478226.0]]},
+    {"pts": [[-145864.0, 478212.0], [-145912.0, 478138.0], [-145952.0, 478086.0], [-145972.0, 478052.0]]},
+    {"pts": [[-145912.0, 478094.0], [-145878.0, 478042.0], [-145850.0, 477996.0], [-145824.0, 477942.0]]},
+    {"pts": [[-145836.0, 477930.0], [-145862.0, 477908.0], [-145898.0, 477894.0], [-145946.0, 477888.0]]},
+    {"pts": [[-146152.0, 477986.0], [-146204.0, 478036.0], [-146244.0, 478086.0]]}
+  ],
+  "retaining_walls": [
+    {
+      "pts": [[-146244.0, 477968.0], [-146224.0, 477946.0], [-146204.0, 477922.0], [-146184.0, 477902.0]],
+      "height": 2.6,
+      "thickness": 0.65,
+      "mat": "bern_sandstone_grey",
+      "railing": true
+    },
+    {
+      "pts": [[-146188.0, 477898.0], [-146156.0, 477884.0], [-146124.0, 477872.0]],
+      "height": 2.4,
+      "thickness": 0.65,
+      "mat": "bern_sandstone_grey",
+      "railing": true
+    },
+    {
+      "pts": [[-146016.0, 477826.0], [-145982.0, 477804.0], [-145944.0, 477782.0], [-145906.0, 477758.0]],
+      "height": 2.8,
+      "thickness": 0.65,
+      "mat": "bern_sandstone_grey",
+      "railing": true
+    }
+  ],
+  "postboxes": [
+    {"x": -145984.0, "z": 477964.0, "yaw_deg": 18.0},
+    {"x": -145898.0, "z": 478084.0, "yaw_deg": 95.0},
+    {"x": -145726.0, "z": 478118.0, "yaw_deg": 140.0}
+  ],
+  "signs": [
+    {"x": -145996.0, "z": 477982.0, "yaw_deg": 45.0, "style": "blue_pedestrian"},
+    {"x": -145958.0, "z": 477936.0, "yaw_deg": 90.0, "style": "blue_pedestrian"},
+    {"x": -145892.0, "z": 478096.0, "yaw_deg": 175.0, "style": "stop_red"},
+    {"x": -145742.0, "z": 478236.0, "yaw_deg": 110.0, "style": "blue_pedestrian"},
+    {"x": -146086.0, "z": 477924.0, "yaw_deg": 0.0, "style": "street"}
+  ]
+}

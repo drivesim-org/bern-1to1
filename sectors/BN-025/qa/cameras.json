@@ -1,0 +1,148 @@
+{
+  "sector_id": "BN-025",
+  "sector_name": "Wankdorf East & Ostermundigen Border North",
+  "matched_video_frames": 0,
+  "selected_video_refs": 0,
+  "shots": [
+    {
+      "name": "BN-025_street_00",
+      "out": "BN-025_street_00.jpg",
+      "pos": [
+        -142976.0,
+        552.97,
+        476350.0
+      ],
+      "target": [
+        -143000.0,
+        556.16,
+        476350.0
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -142976.0,
+      "py": 552.97,
+      "pz": 476350.0,
+      "yawDeg": 270.0
+    },
+    {
+      "name": "BN-025_street_01",
+      "out": "BN-025_street_01.jpg",
+      "pos": [
+        -143694.66,
+        558.51,
+        476224.6
+      ],
+      "target": [
+        -143694.68,
+        559.46,
+        476200.6
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -143694.66,
+      "py": 558.51,
+      "pz": 476224.6,
+      "yawDeg": 360.0
+    },
+    {
+      "name": "BN-025_street_02",
+      "out": "BN-025_street_02.jpg",
+      "pos": [
+        -143243.92,
+        558.72,
+        475589.38
+      ],
+      "target": [
+        -143217.09,
+        560.08,
+        475586.51
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -143243.92,
+      "py": 558.72,
+      "pz": 475589.38,
+      "yawDeg": 83.9
+    },
+    {
+      "name": "BN-025_aerial_se",
+      "out": "BN-025_aerial_se.jpg",
+      "pos": [
+        -142302.79,
+        1163.16,
+        475652.79
+      ],
+      "target": [
+        -143000.0,
+        559.16,
+        476350.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -142302.79,
+      "py": 1163.16,
+      "pz": 475652.79,
+      "yawDeg": 225.0
+    },
+    {
+      "name": "BN-025_aerial_nw",
+      "out": "BN-025_aerial_nw.jpg",
+      "pos": [
+        -143697.21,
+        1163.16,
+        477047.21
+      ],
+      "target": [
+        -143000.0,
+        559.16,
+        476350.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -143697.21,
+      "py": 1163.16,
+      "pz": 477047.21,
+      "yawDeg": 45.0
+    },
+    {
+      "name": "BN-025_night_qa",
+      "out": "BN-025_night_qa.jpg",
+      "pos": [
+        -142976.0,
+        552.97,
+        476350.0
+      ],
+      "target": [
+        -143000.0,
+        556.16,
+        476350.0
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 22.5,
+      "px": -142976.0,
+      "py": 552.97,
+      "pz": 476350.0,
+      "yawDeg": 270.0
+    }
+  ]
+}

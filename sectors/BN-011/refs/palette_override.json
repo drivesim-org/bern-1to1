@@ -1,0 +1,84 @@
+{
+  "sector_id": "BN-011",
+  "calibrated_from": "SWISSIMAGE ortho + Stadt Bern LoD2.2 ground truth (University of Bern Hauptgebaeude, Grosse Schanze, Schanzenstrasse, Bollwerk, Laenggasse South)",
+  "exclude_building_ids": [
+    "2243571"
+  ],
+  "sector_defaults": {
+    "wall_mat": "BernPlasterCream",
+    "plinth_mat": "BernSandstoneDark",
+    "roof_mat": "bern_roof_clay",
+    "shutter_mat": "BernShutterGreen",
+    "has_arcade": false
+  },
+  "by_street": {
+    "hochschulstrasse": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGrey",
+      "has_arcade": false
+    },
+    "schanzenstrasse": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGrey",
+      "has_arcade": false
+    },
+    "bollwerk": {
+      "wall_mat": "bern_sandstone_grey",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": true
+    },
+    "genfergasse": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "speichergasse": {
+      "wall_mat": "bern_sandstone_grey",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": true
+    },
+    "länggassstrasse": {
+      "wall_mat": "BernPlasterOchre",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "falkenplatz": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterRed",
+      "has_arcade": false
+    }
+  },
+  "crosswalks": [
+    {"x": -146655.0, "z": 477170.0, "yaw_deg": 0.0, "length": 10.0, "width": 3.4},
+    {"x": -146690.0, "z": 477110.0, "yaw_deg": 90.0, "length": 9.0, "width": 3.4},
+    {"x": -146970.0, "z": 477090.0, "yaw_deg": 45.0, "length": 8.5, "width": 3.4},
+    {"x": -146815.0, "z": 477020.0, "yaw_deg": 0.0, "length": 8.5, "width": 3.4}
+  ],
+  "bike_lanes": [
+    {"pts": [[-146680.0, 477230.0], [-146672.0, 477120.0], [-146655.0, 477020.0]]},
+    {"pts": [[-147050.0, 477055.0], [-146960.0, 477105.0], [-146860.0, 477135.0]]}
+  ],
+  "postboxes": [
+    {"x": -146850.0, "z": 477102.0, "yaw_deg": 0.0},
+    {"x": -146650.0, "z": 477150.0, "yaw_deg": 90.0}
+  ],
+  "signs": [
+    {"x": -146670.0, "z": 477185.0, "kind": "tram", "yaw_deg": 0.0},
+    {"x": -146840.0, "z": 477095.0, "kind": "pedestrian", "yaw_deg": 90.0},
+    {"x": -147010.0, "z": 477075.0, "kind": "pedestrian", "yaw_deg": 45.0}
+  ]
+}

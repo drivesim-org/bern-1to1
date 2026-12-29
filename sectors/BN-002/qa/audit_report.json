@@ -1,0 +1,60 @@
+{
+  "scope": "BN-002",
+  "ok": true,
+  "entries_checked": 27,
+  "glbs_checked": 5,
+  "total_triangles": 178701,
+  "total_size_mib": 12.225,
+  "global_issues": [],
+  "mask_overlaps": [],
+  "mask_oob": [],
+  "road_hits": [],
+  "tree_mask_issues": [],
+  "glbs": [
+    {
+      "file": "bn002_hero.glb",
+      "size_mib": 0.212,
+      "triangles": 2308,
+      "images": 4,
+      "materials": 14,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn002_b00.glb",
+      "size_mib": 2.939,
+      "triangles": 43371,
+      "images": 4,
+      "materials": 15,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn002_b01.glb",
+      "size_mib": 2.973,
+      "triangles": 43576,
+      "images": 4,
+      "materials": 16,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn002_b02.glb",
+      "size_mib": 3.42,
+      "triangles": 50321,
+      "images": 4,
+      "materials": 23,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn002_b03.glb",
+      "size_mib": 2.681,
+      "triangles": 39125,
+      "images": 4,
+      "materials": 25,
+      "ok": true,
+      "issues": []
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "sector_id": "BN-003",
+  "calibrated_from": "SWISSIMAGE 10cm ortho + Bahnhofplatz/Spitalgasse/Bubenbergplatz hero refs",
+  "sector_defaults": {
+    "wall_mat": "BernPlasterCream",
+    "roof_mat": "bern_roof_clay",
+    "shutter_mat": "BernShutterGreen"
+  },
+  "by_street": {
+    "spitalgasse": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "BernSandstoneDark",
+      "shutter_mat": "BernShutterGreen",
+      "roof_mat": "bern_roof_clay",
+      "has_arcade": true
+    },
+    "neuengasse": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "shutter_mat": "BernShutterGrey",
+      "roof_mat": "bern_roof_clay"
+    },
+    "aarbergergasse": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "BernSandstoneDark",
+      "shutter_mat": "BernShutterGreen",
+      "roof_mat": "bern_roof_clay"
+    },
+    "bahnhoftplatz": {
+      "wall_mat": "BernPlasterGrey",
+      "plinth_mat": "BernSandstoneDark",
+      "shutter_mat": "BernShutterGrey",
+      "roof_mat": "BernRoofFlatGravel"
+    },
+    "bahnhofplatz": {
+      "wall_mat": "BernPlasterGrey",
+      "plinth_mat": "BernSandstoneDark",
+      "shutter_mat": "BernShutterGrey",
+      "roof_mat": "BernRoofFlatGravel"
+    },
+    "bubenbergplatz": {
+      "wall_mat": "BernSandstoneTrim",
+      "plinth_mat": "BernSandstoneDark",
+      "shutter_mat": "BernShutterGrey",
+      "roof_mat": "bern_roof_clay",
+      "has_arcade": true
+    },
+    "bollwerk": {
+      "wall_mat": "BernPlasterWhite",
+      "plinth_mat": "BernSandstoneDark",
+      "shutter_mat": "BernShutterGrey",
+      "roof_mat": "BernRoofFlatGravel"
+    },
+    "schauplatzgasse": {
+      "wall_mat": "BernPlasterOchre",
+      "plinth_mat": "BernSandstoneDark",
+      "shutter_mat": "BernShutterGreen",
+      "roof_mat": "bern_roof_clay"
+    },
+    "schwanengasse": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "shutter_mat": "BernShutterGrey",
+      "roof_mat": "bern_roof_clay"
+    }
+  },
+  "crosswalks": [
+    {"x": -146752.0, "z": 477412.0, "yaw_deg": 8.0, "width": 8.4, "length": 3.4},
+    {"x": -146698.0, "z": 477420.0, "yaw_deg": 96.0, "width": 7.6, "length": 3.2},
+    {"x": -146644.0, "z": 477462.0, "yaw_deg": 12.0, "width": 7.2, "length": 3.2},
+    {"x": -146692.0, "z": 477378.0, "yaw_deg": 4.0, "width": 8.0, "length": 3.2},
+    {"x": -146728.0, "z": 477512.0, "yaw_deg": 92.0, "width": 7.8, "length": 3.2},
+    {"x": -146586.0, "z": 477426.0, "yaw_deg": 86.0, "width": 6.8, "length": 3.0},
+    {"x": -146784.0, "z": 477468.0, "yaw_deg": 85.0, "width": 7.6, "length": 3.2},
+    {"x": -146684.0, "z": 477336.0, "yaw_deg": 10.0, "width": 7.4, "length": 3.2}
+  ],
+  "bike_lanes": [
+    {
+      "pts": [
+        [-146735.0, 477385.0],
+        [-146728.0, 477420.0],
+        [-146718.0, 477452.0],
+        [-146690.0, 477470.0]
+      ]
+    },
+    {
+      "pts": [
+        [-146812.0, 477452.0],
+        [-146785.0, 477455.0],
+        [-146755.0, 477458.0]
+      ]
+    }
+  ],
+  "postboxes": [
+    {"x": -146734.5, "z": 477414.0, "yaw_deg": 175.0},
+    {"x": -146748.0, "z": 477496.0, "yaw_deg": 95.0},
+    {"x": -146632.0, "z": 477456.0, "yaw_deg": 270.0},
+    {"x": -146622.0, "z": 477362.0, "yaw_deg": 15.0}
+  ],
+  "signs": [
+    {"x": -146742.0, "z": 477436.0, "yaw_deg": 90.0, "style": "blue_pedestrian"},
+    {"x": -146710.0, "z": 477462.0, "yaw_deg": 180.0, "style": "stop_red"},
+    {"x": -146780.0, "z": 477478.0, "yaw_deg": 120.0, "style": "blue_pedestrian"},
+    {"x": -146695.0, "z": 477512.0, "yaw_deg": 270.0, "style": "white_street"},
+    {"x": -146645.0, "z": 477478.0, "yaw_deg": 85.0, "style": "blue_pedestrian"},
+    {"x": -146608.0, "z": 477392.0, "yaw_deg": 5.0, "style": "stop_red"},
+    {"x": -146686.0, "z": 477328.0, "yaw_deg": 170.0, "style": "blue_pedestrian"},
+    {"x": -146760.0, "z": 477524.0, "yaw_deg": 100.0, "style": "white_street"}
+  ]
+}

@@ -12,10 +12,16 @@ __pycache__/
 *.tar
 *.zip
 ci_out/
-sectors/*/refs/
+bin/
+sectors/*/refs/*
+!sectors/*/refs/palette_override.json
 sectors/*/renders/
+sectors/*/qa/renders_r*/
+sectors/*/qa/*.jpg
 qa_data_root/
 metadata/walks_firestore.json
 metadata/walked.geojson
 metadata/markers.geojson
 metadata/bern_walks_index.json
+metadata/landmarks_bern.json
+metadata/landmarks_live_merged.json

@@ -1,0 +1,211 @@
+{
+  "sector_id": "BN-005",
+  "calibrated_from": "Walk 106 / BN-005 video contact sheet + SWISSIMAGE ortho + Stadt Bern ground truth (Bundesterrasse, Marzilibahn, Freibad Marzili, Kleine Schanze & Sulgeneckstrasse/Monbijoustrasse corridor)",
+  "exclude_building_ids": [
+    "1235520",
+    "504011737"
+  ],
+  "sector_defaults": {
+    "wall_mat": "BernPlasterCream",
+    "plinth_mat": "BernSandstoneDark",
+    "roof_mat": "bern_roof_clay",
+    "shutter_mat": "BernShutterRed",
+    "has_arcade": false
+  },
+  "by_street": {
+    "monbijoustrasse": {
+      "wall_mat": "BernPlasterOchre",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterRed",
+      "has_arcade": false
+    },
+    "sulgeneckstrasse": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterRed",
+      "has_arcade": false
+    },
+    "sandrainstrasse": {
+      "wall_mat": "BernPlasterOchre",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterRed",
+      "has_arcade": false
+    },
+    "brückenstrasse": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "brueckenstrasse": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "bundesrain": {
+      "wall_mat": "BernPlasterOchre",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterRed",
+      "has_arcade": false
+    },
+    "bundesterrasse": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "marzilistrasse": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "aarstrasse": {
+      "wall_mat": "BernPlasterOchre",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterRed",
+      "has_arcade": false
+    },
+    "dalmaziquai": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterRed",
+      "has_arcade": false
+    },
+    "weihergasse": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "münzrain": {
+      "wall_mat": "BernPlasterOchre",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "erlenweg": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterRed",
+      "has_arcade": false
+    }
+  },
+  "retaining_walls": [
+    {
+      "pts": [
+        [-146478.0, 477710.0],
+        [-146430.0, 477708.0],
+        [-146380.0, 477710.0],
+        [-146335.0, 477714.0]
+      ],
+      "height": 2.4,
+      "thickness": 0.75,
+      "mat": "bern_sandstone_warm",
+      "railing": true
+    }
+  ],
+  "crosswalks": [
+    {
+      "x": -146448.0,
+      "z": 477964.0,
+      "yaw_deg": 29.0,
+      "width": 7.0,
+      "length": 3.2
+    },
+    {
+      "x": -146426.0,
+      "z": 478226.0,
+      "yaw_deg": 42.0,
+      "width": 6.8,
+      "length": 3.0
+    },
+    {
+      "x": -146456.0,
+      "z": 478192.0,
+      "yaw_deg": 8.0,
+      "width": 7.0,
+      "length": 3.0
+    }
+  ],
+  "bike_lanes": [
+    {
+      "pts": [
+        [-146545.0, 478238.0],
+        [-146505.0, 478218.0],
+        [-146468.0, 478192.0],
+        [-146438.0, 478158.0],
+        [-146414.0, 478118.0],
+        [-146392.0, 478072.0],
+        [-146372.0, 478028.0],
+        [-146356.0, 477990.0]
+      ]
+    },
+    {
+      "pts": [
+        [-146536.0, 478256.0],
+        [-146498.0, 478234.0],
+        [-146462.0, 478208.0],
+        [-146434.0, 478174.0],
+        [-146408.0, 478132.0],
+        [-146385.0, 478085.0],
+        [-146364.0, 478041.0]
+      ]
+    },
+    {
+      "pts": [
+        [-146542.0, 477912.0],
+        [-146504.0, 477884.0],
+        [-146470.0, 477848.0],
+        [-146434.0, 477806.0],
+        [-146398.0, 477764.0]
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "x": -146514.0,
+      "z": 478206.0,
+      "yaw_deg": 38.0,
+      "style": "blue_pedestrian"
+    },
+    {
+      "x": -146444.0,
+      "z": 478142.0,
+      "yaw_deg": 142.0,
+      "style": "blue_pedestrian"
+    },
+    {
+      "x": -146384.0,
+      "z": 478010.0,
+      "yaw_deg": 215.0,
+      "style": "bike_route"
+    }
+  ],
+  "postboxes": [
+    {
+      "x": -146446.0,
+      "z": 478152.0,
+      "yaw_deg": 28.0
+    },
+    {
+      "x": -146478.0,
+      "z": 477862.0,
+      "yaw_deg": 110.0
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "sector_id": "BN-014",
+  "sector_name": "Inselspital, Muesmatt & Bierhuebeli",
+  "matched_video_frames": 5,
+  "selected_video_refs": 5,
+  "shots": [
+    {
+      "name": "BN-014_vref_00_walk_106",
+      "out": "BN-014_vref_00_walk_106.jpg",
+      "pos": [
+        -147913.47,
+        533.43,
+        477725.94
+      ],
+      "target": [
+        -147948.28,
+        538.31,
+        477716.74
+      ],
+      "eye_above_ground": 1.85,
+      "target_above_ground": 2.8,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -147913.47,
+      "py": 533.43,
+      "pz": 477725.94,
+      "yawDeg": 284.8,
+      "ref_video_frame": "/home/user/.gemini/antigravity/scratch/drivesim-bern-1to1/keyframes/walk_106/f_00212.jpg",
+      "ref_label": "walk_106 f_00212.jpg t=423s"
+    },
+    {
+      "name": "BN-014_vref_01_walk_106",
+      "out": "BN-014_vref_01_walk_106.jpg",
+      "pos": [
+        -147944.51,
+        538.31,
+        477701.23
+      ],
+      "target": [
+        -147979.31,
+        540.56,
+        477692.04
+      ],
+      "eye_above_ground": 1.85,
+      "target_above_ground": 2.8,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -147944.51,
+      "py": 538.31,
+      "pz": 477701.23,
+      "yawDeg": 284.8,
+      "ref_video_frame": "/home/user/.gemini/antigravity/scratch/drivesim-bern-1to1/keyframes/walk_106/f_00213.jpg",
+      "ref_label": "walk_106 f_00213.jpg t=425s"
+    },
+    {
+      "name": "BN-014_vref_02_walk_106",
+      "out": "BN-014_vref_02_walk_106.jpg",
+      "pos": [
+        -147958.49,
+        538.81,
+        477701.7
+      ],
+      "target": [
+        -147994.42,
+        540.86,
+        477699.44
+      ],
+      "eye_above_ground": 1.85,
+      "target_above_ground": 2.8,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -147958.49,
+      "py": 538.81,
+      "pz": 477701.7,
+      "yawDeg": 273.6,
+      "ref_video_frame": "/home/user/.gemini/antigravity/scratch/drivesim-bern-1to1/keyframes/walk_106/f_00214.jpg",
+      "ref_label": "walk_106 f_00214.jpg t=427s"
+    },
+    {
+      "name": "BN-014_vref_03_walk_106",
+      "out": "BN-014_vref_03_walk_106.jpg",
+      "pos": [
+        -147978.15,
+        539.5,
+        477700.47
+      ],
+      "target": [
+        -148012.13,
+        540.87,
+        477712.37
+      ],
+      "eye_above_ground": 1.85,
+      "target_above_ground": 2.8,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -147978.15,
+      "py": 539.5,
+      "pz": 477700.47,
+      "yawDeg": 250.7,
+      "ref_video_frame": "/home/user/.gemini/antigravity/scratch/drivesim-bern-1to1/keyframes/walk_106/f_00215.jpg",
+      "ref_label": "walk_106 f_00215.jpg t=429s"
+    },
+    {
+      "name": "BN-014_vref_04_walk_106",
+      "out": "BN-014_vref_04_walk_106.jpg",
+      "pos": [
+        -147997.07,
+        539.83,
+        477707.11
+      ],
+      "target": [
+        -148026.27,
+        540.93,
+        477728.17
+      ],
+      "eye_above_ground": 1.85,
+      "target_above_ground": 2.8,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -147997.07,
+      "py": 539.83,
+      "pz": 477707.11,
+      "yawDeg": 234.2,
+      "ref_video_frame": "/home/user/.gemini/antigravity/scratch/drivesim-bern-1to1/keyframes/walk_106/f_00216.jpg",
+      "ref_label": "walk_106 f_00216.jpg t=431s"
+    },
+    {
+      "name": "BN-014_aerial_se",
+      "out": "BN-014_aerial_se.jpg",
+      "pos": [
+        -147207.85,
+        975.2,
+        476707.85
+      ],
+      "target": [
+        -147700.0,
+        551.2,
+        477200.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -147207.85,
+      "py": 975.2,
+      "pz": 476707.85,
+      "yawDeg": 225.0
+    },
+    {
+      "name": "BN-014_aerial_nw",
+      "out": "BN-014_aerial_nw.jpg",
+      "pos": [
+        -148192.15,
+        975.2,
+        477692.15
+      ],
+      "target": [
+        -147700.0,
+        551.2,
+        477200.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -148192.15,
+      "py": 975.2,
+      "pz": 477692.15,
+      "yawDeg": 45.0
+    },
+    {
+      "name": "BN-014_night_qa",
+      "out": "BN-014_night_qa.jpg",
+      "pos": [
+        -147913.47,
+        533.43,
+        477725.94
+      ],
+      "target": [
+        -147948.28,
+        538.31,
+        477716.74
+      ],
+      "eye_above_ground": 1.85,
+      "target_above_ground": 2.8,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 22.5,
+      "px": -147913.47,
+      "py": 533.43,
+      "pz": 477725.94,
+      "yawDeg": 284.8
+    }
+  ]
+}

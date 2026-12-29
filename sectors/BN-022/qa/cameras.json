@@ -1,0 +1,148 @@
+{
+  "sector_id": "BN-022",
+  "sector_name": "Schosshalde & Zentrum Paul Klee West",
+  "matched_video_frames": 0,
+  "selected_video_refs": 0,
+  "shots": [
+    {
+      "name": "BN-022_street_00",
+      "out": "BN-022_street_00.jpg",
+      "pos": [
+        -144283.39,
+        575.94,
+        477196.94
+      ],
+      "target": [
+        -144300.0,
+        578.6,
+        477200.0
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -144283.39,
+      "py": 575.94,
+      "pz": 477196.94,
+      "yawDeg": 259.6
+    },
+    {
+      "name": "BN-022_street_01",
+      "out": "BN-022_street_01.jpg",
+      "pos": [
+        -144530.33,
+        590.25,
+        477049.41
+      ],
+      "target": [
+        -144530.35,
+        590.25,
+        477025.41
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -144530.33,
+      "py": 590.25,
+      "pz": 477049.41,
+      "yawDeg": 360.0
+    },
+    {
+      "name": "BN-022_street_02",
+      "out": "BN-022_street_02.jpg",
+      "pos": [
+        -144271.64,
+        568.93,
+        476820.65
+      ],
+      "target": [
+        -144255.64,
+        570.94,
+        476820.61
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -144271.64,
+      "py": 568.93,
+      "pz": 476820.65,
+      "yawDeg": 89.9
+    },
+    {
+      "name": "BN-022_aerial_se",
+      "out": "BN-022_aerial_se.jpg",
+      "pos": [
+        -143807.85,
+        1005.6,
+        476707.85
+      ],
+      "target": [
+        -144300.0,
+        581.6,
+        477200.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -143807.85,
+      "py": 1005.6,
+      "pz": 476707.85,
+      "yawDeg": 225.0
+    },
+    {
+      "name": "BN-022_aerial_nw",
+      "out": "BN-022_aerial_nw.jpg",
+      "pos": [
+        -144792.15,
+        1005.6,
+        477692.15
+      ],
+      "target": [
+        -144300.0,
+        581.6,
+        477200.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -144792.15,
+      "py": 1005.6,
+      "pz": 477692.15,
+      "yawDeg": 45.0
+    },
+    {
+      "name": "BN-022_night_qa",
+      "out": "BN-022_night_qa.jpg",
+      "pos": [
+        -144283.39,
+        575.94,
+        477196.94
+      ],
+      "target": [
+        -144300.0,
+        578.6,
+        477200.0
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 22.5,
+      "px": -144283.39,
+      "py": 575.94,
+      "pz": 477196.94,
+      "yawDeg": 259.6
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "sector_id": "BN-010",
+  "sector_name": "Lorrainebruecke, Lorraine & Schuetzenmatte",
+  "matched_video_frames": 0,
+  "selected_video_refs": 0,
+  "shots": [
+    {
+      "name": "BN-010_hero_lorraine",
+      "out": "BN-010_hero_lorraine.jpg",
+      "pos": [
+        -146360.0,
+        547.64,
+        476880.0
+      ],
+      "target": [
+        -146455.0,
+        512.8,
+        476845.0
+      ],
+      "fov": 62.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -146360.0,
+      "py": 547.64,
+      "pz": 476880.0,
+      "yawDeg": 290.2
+    },
+    {
+      "name": "BN-010_hero_kunstmuseum",
+      "out": "BN-010_hero_kunstmuseum.jpg",
+      "pos": [
+        -146523.8,
+        549.21,
+        477042.5
+      ],
+      "target": [
+        -146468.8,
+        547.21,
+        477084.5
+      ],
+      "fov": 62.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -146523.8,
+      "py": 549.21,
+      "pz": 477042.5,
+      "yawDeg": 127.4
+    },
+    {
+      "name": "BN-010_street_00",
+      "out": "BN-010_street_00.jpg",
+      "pos": [
+        -146376.0,
+        498.26,
+        476975.0
+      ],
+      "target": [
+        -146400.0,
+        500.56,
+        476975.0
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -146376.0,
+      "py": 498.26,
+      "pz": 476975.0,
+      "yawDeg": 270.0
+    },
+    {
+      "name": "BN-010_street_01",
+      "out": "BN-010_street_01.jpg",
+      "pos": [
+        -146469.25,
+        541.6,
+        477193.53
+      ],
+      "target": [
+        -146463.53,
+        543.58,
+        477155.67
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -146469.25,
+      "py": 541.6,
+      "pz": 477193.53,
+      "yawDeg": 8.6
+    },
+    {
+      "name": "BN-010_street_02",
+      "out": "BN-010_street_02.jpg",
+      "pos": [
+        -146384.54,
+        540.09,
+        477184.22
+      ],
+      "target": [
+        -146349.93,
+        539.7,
+        477173.58
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -146384.54,
+      "py": 540.09,
+      "pz": 477184.22,
+      "yawDeg": 72.9
+    },
+    {
+      "name": "BN-010_aerial_se",
+      "out": "BN-010_aerial_se.jpg",
+      "pos": [
+        -146174.43,
+        693.56,
+        476749.43
+      ],
+      "target": [
+        -146400.0,
+        503.56,
+        476975.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -146174.43,
+      "py": 693.56,
+      "pz": 476749.43,
+      "yawDeg": 225.0
+    },
+    {
+      "name": "BN-010_aerial_nw",
+      "out": "BN-010_aerial_nw.jpg",
+      "pos": [
+        -146625.57,
+        693.56,
+        477200.57
+      ],
+      "target": [
+        -146400.0,
+        503.56,
+        476975.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -146625.57,
+      "py": 693.56,
+      "pz": 477200.57,
+      "yawDeg": 45.0
+    },
+    {
+      "name": "BN-010_night_qa",
+      "out": "BN-010_night_qa.jpg",
+      "pos": [
+        -146360.0,
+        547.64,
+        476880.0
+      ],
+      "target": [
+        -146455.0,
+        512.8,
+        476845.0
+      ],
+      "eye_above_ground": 2.0,
+      "target_above_ground": 3.5,
+      "fov": 62.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 22.5,
+      "px": -146360.0,
+      "py": 547.64,
+      "pz": 476880.0,
+      "yawDeg": 290.2
+    }
+  ]
+}

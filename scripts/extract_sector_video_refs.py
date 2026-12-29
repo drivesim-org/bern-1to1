@@ -28,7 +28,7 @@ for _p in (
         sys.path.insert(0, _p)
 
 import baunatal_core_fsb_utils as fsb_utils  # noqa: E402
-from mapkit.terrain_math import sample_ground_y  # noqa: E402
+from mapkit.terrain_math import is_asphalt, sample_ground_y  # noqa: E402
 
 fsb_utils.FSB_CACHE = str(FSB_DIR)
 
@@ -159,48 +159,173 @@ def build_sector_refs_and_cameras(sector: dict, all_frames: list[dict]) -> dict:
         ]
         stitch_contact_sheet(items, ref_dir / "video_contact_sheet.jpg", cols=2, tile_w=640, tile_h=360)
 
+    gt_path = ref_dir / "sector_ground_truth.json"
+    blds_gt = json.loads(gt_path.read_text(encoding="utf-8")).get("buildings", []) if gt_path.exists() else []
+    bld_boxes = []
+    for b in blds_gt:
+        pw = b.get("poly_w") or []
+        if pw:
+            xs = [float(p[0]) for p in pw]
+            zs = [float(p[1]) for p in pw]
+            bld_boxes.append((min(xs) - 1.5, min(zs) - 1.5, max(xs) + 1.5, max(zs) + 1.5))
+
+    def _in_building(x: float, z: float) -> bool:
+        return any(bx0 <= x <= bx1 and bz0 <= z <= bz1 for bx0, bz0, bx1, bz1 in bld_boxes)
+
+    def _snap_camera_to_street(wx: float, wz: float) -> tuple[float, float]:
+        # If raw walked.be GPS drifted into a building or off the road, snap to nearest open street/asphalt point!
+        if is_asphalt(sampler, wx, wz) and not _in_building(wx, wz):
+            return wx, wz
+        for r in (2.5, 5.0, 8.0, 11.0, 15.0):
+            for k in range(16):
+                ang = 2.0 * math.pi * k / 16.0
+                tx_, tz_ = wx + math.cos(ang) * r, wz + math.sin(ang) * r
+                if is_asphalt(sampler, tx_, tz_) and not _in_building(tx_, tz_):
+                    return tx_, tz_
+        if not _in_building(wx, wz):
+            return wx, wz
+        for r in (4.0, 8.0, 12.0, 18.0):
+            for k in range(16):
+                ang = 2.0 * math.pi * k / 16.0
+                tx_, tz_ = wx + math.cos(ang) * r, wz + math.sin(ang) * r
+                if not _in_building(tx_, tz_):
+                    return tx_, tz_
+        return wx, wz
+
     shots: list[dict] = []
-    # 1. Exact GPS-matched street-level viewpoints from walked.be videos
+    # 1. Exact GPS-matched street-level viewpoints from walked.be videos (snapped clear of building interiors!)
     for idx, fr in enumerate(chosen):
-        gy = sample_ground_y(sampler, fr["wx"], fr["wz"])
+        cam_x, cam_z = _snap_camera_to_street(fr["wx"], fr["wz"])
+        gy = sample_ground_y(sampler, cam_x, cam_z)
+        yaw_rad = math.radians(fr["yaw_deg"])
+        fx, fz = math.sin(yaw_rad), -math.cos(yaw_rad)
+        tx, tz = cam_x + fx * 36.0, cam_z + fz * 36.0
+        ty = sample_ground_y(sampler, tx, tz) + 2.8
+        sname = f"{sid}_vref_{idx:02d}_{fr['walk_dir']}"
         shots.append({
-            "name": f"{sid}_vref_{idx:02d}_{fr['walk_dir']}",
-            "px": round(fr["wx"], 2),
-            "py": round(gy + 1.85, 2),
-            "pz": round(fr["wz"], 2),
-            "yawDeg": fr["yaw_deg"],
-            "pitchDeg": -3.0,
-            "fovDeg": 66.0,
-            "width": 960,
-            "height": 540,
+            "name": sname,
+            "out": f"{sname}.jpg",
+            "pos": [round(cam_x, 2), round(gy + 1.85, 2), round(cam_z, 2)],
+            "target": [round(tx, 2), round(ty, 2), round(tz, 2)],
+            "eye_above_ground": 1.85,
+            "target_above_ground": 2.8,
+            "fov": 66.0,
+            "w": 960,
+            "h": 540,
             "hour": 14.5,
+            "px": round(cam_x, 2),
+            "py": round(gy + 1.85, 2),
+            "pz": round(cam_z, 2),
+            "yawDeg": fr["yaw_deg"],
             "ref_video_frame": fr["path"],
             "ref_label": f"{fr['walk_dir']} {fr['file']} t={fr['t_sec']:.0f}s",
         })
 
-    # If no video frames extracted yet for this sector, synthesize 4 street-level views near key landmarks/streets
-    if not shots:
+    # Dedicated hero monument showcase shots for Tier-1 Bern sectors (camera dx/dz offset from monument target)
+    HERO_SHOWCASE_SPECS: dict[str, list[tuple[str, float, float, float, float, float, float]]] = {
+        # sid: [(tag, tx, tz, tgt_h, cam_dx, cam_dz, cam_h), ...]
+        "BN-001": [
+            ("hero_muenster", -145832.3, 477535.6, 36.0, -78.0, 26.0, 14.0),
+            ("hero_zytglogge", -146115.6, 477453.1, 18.0, 48.0, 8.0, 6.0),
+        ],
+        "BN-002": [
+            ("hero_bundeshaus", -146393.8, 477610.2, 24.0, -18.0, -72.0, 14.0),
+            ("hero_kaefigturm", -146410.7, 477424.3, 16.0, 52.0, -6.0, 6.0),
+        ],
+        "BN-003": [
+            ("hero_heiliggeist", -146657.5, 477433.8, 22.0, -56.0, -24.0, 9.0),
+            ("hero_baldachin", -146716.5, 477455.5, 6.5, 46.0, 26.0, 14.0),
+        ],
+        "BN-004": [
+            ("hero_nydegg", -145310.0, 477380.0, 14.0, -55.0, -68.0, 26.0),
+            ("hero_baerenpark", -145218.8, 477471.4, 8.0, -65.0, -35.0, 22.0),
+        ],
+        "BN-005": [
+            ("hero_bundesterrasse", -146450.0, 477715.0, 12.0, 28.0, 95.0, 34.0),
+            ("hero_marzili", -146390.0, 478225.0, 6.0, -68.0, -52.0, 22.0),
+        ],
+        "BN-006": [
+            ("hero_kirchenfeld", -146150.0, 477755.0, 16.0, -85.0, 40.0, 34.0),
+            ("hero_hist_museum", -146017.7, 478001.4, 20.0, -68.0, -52.0, 16.0),
+        ],
+        "BN-007": [
+            ("hero_hirschengraben", -146786.0, 477760.3, 18.0, -65.0, -55.0, 16.0),
+            ("hero_effinger", -146976.9, 477703.5, 16.0, 58.0, -45.0, 14.0),
+        ],
+        "BN-008": [
+            ("hero_thunplatz", -145420.0, 477985.0, 10.0, -58.0, -42.0, 16.0),
+            ("hero_matte_weir", -145740.0, 477695.0, 10.0, -72.0, 48.0, 24.0),
+        ],
+        "BN-009": [
+            ("hero_kornhausbruecke", -146060.0, 477090.0, 18.0, -95.0, -25.0, 36.0),
+            ("hero_kursaal", -146070.3, 476847.6, 16.0, 75.0, 55.0, 22.0),
+        ],
+        "BN-010": [
+            ("hero_lorraine", -146455.0, 476845.0, 16.0, 95.0, 35.0, 32.0),
+            ("hero_kunstmuseum", -146468.8, 477084.5, 14.0, -55.0, -42.0, 16.0),
+        ],
+        "BN-011": [
+            ("hero_university", -146854.0, 477150.0, 16.0, -58.0, -56.0, 26.0),
+            ("hero_schanze", -146760.0, 477205.0, 12.0, 62.0, -52.0, 18.0),
+        ],
+        "BN-012": [
+            ("hero_rosengarten", -145161.7, 476987.9, 10.0, -68.0, 52.0, 24.0),
+            ("hero_viktoria", -145350.5, 476903.2, 16.0, -68.0, -58.0, 18.0),
+        ],
+    }
+
+    for tag, tx, tz, tgt_h, dx, dz, cam_h in HERO_SHOWCASE_SPECS.get(sid, []):
+        cam_x, cam_z = tx + dx, tz + dz
+        if cam_h <= 10.0:
+            cam_x, cam_z = _snap_camera_to_street(cam_x, cam_z)
+        gy = sample_ground_y(sampler, cam_x, cam_z)
+        ty = sample_ground_y(sampler, tx, tz) + tgt_h
+        yaw = math.degrees(math.atan2(tx - cam_x, -(tz - cam_z))) % 360.0
+        sname = f"{sid}_{tag}"
+        shots.append({
+            "name": sname,
+            "out": f"{sname}.jpg",
+            "pos": [round(cam_x, 2), round(gy + cam_h, 2), round(cam_z, 2)],
+            "target": [round(tx, 2), round(ty, 2), round(tz, 2)],
+            "fov": 62.0,
+            "w": 1024,
+            "h": 576,
+            "hour": 14.5,
+            "px": round(cam_x, 2),
+            "py": round(gy + cam_h, 2),
+            "pz": round(cam_z, 2),
+            "yawDeg": round(yaw, 1),
+        })
+
+    # If no video frames extracted yet for this sector, synthesize 3 street-level views near key landmarks/streets
+    if not chosen:
         gt_path = ref_dir / "sector_ground_truth.json"
         blds = json.loads(gt_path.read_text(encoding="utf-8")).get("buildings", []) if gt_path.exists() else []
         anchors = [(cx, cz)]
-        for b in blds[:: max(1, len(blds) // 3)][:3]:
+        for b in blds[:: max(1, len(blds) // 3)][:2]:
             anchors.append((float(b["cx"]), float(b["cz"])))
-        for idx, (ax, az) in enumerate(anchors[:4]):
-            # Offset camera 18m onto nearest road/open point
-            cam_x, cam_z = ax + 18.0 * math.cos(idx * 1.57), az + 18.0 * math.sin(idx * 1.57)
+        for idx, (ax, az) in enumerate(anchors[:3]):
+            raw_x, raw_z = ax + 24.0 * math.cos(idx * 1.57), az + 24.0 * math.sin(idx * 1.57)
+            cam_x, cam_z = _snap_camera_to_street(raw_x, raw_z)
             gy = sample_ground_y(sampler, cam_x, cam_z)
+            ty = sample_ground_y(sampler, ax, az) + 5.0
             yaw = math.degrees(math.atan2(ax - cam_x, -(az - cam_z))) % 360.0
+            sname = f"{sid}_street_{idx:02d}"
             shots.append({
-                "name": f"{sid}_street_{idx:02d}",
+                "name": sname,
+                "out": f"{sname}.jpg",
+                "pos": [round(cam_x, 2), round(gy + 2.2, 2), round(cam_z, 2)],
+                "target": [round(ax, 2), round(ty, 2), round(az, 2)],
+                "eye_above_ground": 2.2,
+                "target_above_ground": 5.0,
+                "fov": 66.0,
+                "w": 960,
+                "h": 540,
+                "hour": 14.5,
                 "px": round(cam_x, 2),
                 "py": round(gy + 2.2, 2),
                 "pz": round(cam_z, 2),
                 "yawDeg": round(yaw, 1),
-                "pitchDeg": -4.0,
-                "fovDeg": 66.0,
-                "width": 960,
-                "height": 540,
-                "hour": 14.5,
             })
 
     # 2. High oblique aerial overview shots (SE & NW) + Night shader verification shot!
@@ -212,32 +337,40 @@ def build_sector_refs_and_cameras(sector: dict, all_frames: list[dict]) -> dict:
         ox = cx + math.sin(rad) * dist
         oz = cz + math.cos(rad) * dist
         yaw = math.degrees(math.atan2(cx - ox, -(cz - oz))) % 360.0
+        sname = f"{sid}_{label}"
         shots.append({
-            "name": f"{sid}_{label}",
+            "name": sname,
+            "out": f"{sname}.jpg",
+            "pos": [round(ox, 2), round(cy + alt, 2), round(oz, 2)],
+            "target": [round(cx, 2), round(cy + 8.0, 2), round(cz, 2)],
+            "fov": 58.0,
+            "w": 1024,
+            "h": 576,
+            "hour": 14.5,
             "px": round(ox, 2),
             "py": round(cy + alt, 2),
             "pz": round(oz, 2),
             "yawDeg": round(yaw, 1),
-            "pitchDeg": -34.0,
-            "fovDeg": 58.0,
-            "width": 1024,
-            "height": 576,
-            "hour": 14.5,
         })
 
     # 3. Night-shader QA shot (22:30) from primary street viewpoint
     s0 = shots[0]
+    sname_n = f"{sid}_night_qa"
     shots.append({
-        "name": f"{sid}_night_qa",
+        "name": sname_n,
+        "out": f"{sname_n}.jpg",
+        "pos": list(s0["pos"]),
+        "target": list(s0["target"]),
+        "eye_above_ground": s0.get("eye_above_ground", 2.0),
+        "target_above_ground": s0.get("target_above_ground", 3.5),
+        "fov": s0["fov"],
+        "w": s0["w"],
+        "h": s0["h"],
+        "hour": 22.5,
         "px": s0["px"],
         "py": s0["py"],
         "pz": s0["pz"],
         "yawDeg": s0["yawDeg"],
-        "pitchDeg": s0["pitchDeg"],
-        "fovDeg": s0["fovDeg"],
-        "width": 960,
-        "height": 540,
-        "hour": 22.5,
     })
 
     cam_doc = {

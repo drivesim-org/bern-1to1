@@ -1,0 +1,105 @@
+{
+  "sector_id": "BN-004",
+  "calibrated_from": "Walk 011 / Nydeggasse, Gerechtigkeitsgasse, Junkerngasse, Matte, Nydeggbruecke, Untertorbruecke & BaerenPark geodata",
+  "exclude_building_ids": [
+    "191170631"
+  ],
+  "sector_defaults": {
+    "wall_mat": "bern_sandstone_warm",
+    "plinth_mat": "BernSandstoneDark",
+    "roof_mat": "bern_roof_clay",
+    "shutter_mat": "BernShutterGreen",
+    "has_arcade": false
+  },
+  "by_street": {
+    "gerechtigkeitsgasse": {
+      "wall_mat": "bern_sandstone_grey",
+      "plinth_mat": "bern_sandstone_grey",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": true
+    },
+    "junkerngasse": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "bern_sandstone_grey",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": true
+    },
+    "postgasse": {
+      "wall_mat": "bern_sandstone_grey",
+      "plinth_mat": "bern_sandstone_grey",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterRed",
+      "has_arcade": true
+    },
+    "nydeggasse": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "bern_sandstone_grey",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": true
+    },
+    "nydeggstalden": {
+      "wall_mat": "BernPlasterOchre",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "schifflaube": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterRed",
+      "has_arcade": false
+    },
+    "mühlenplatz": {
+      "wall_mat": "BernPlasterOchre",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "grosser muristalden": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "aargauerstalden": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "klösterlistutz": {
+      "wall_mat": "BernPlasterOchre",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterRed",
+      "has_arcade": false
+    }
+  },
+  "crosswalks": [
+    {"x": -145420.0, "z": 477382.0, "yaw_deg": 90.0, "length": 8.0, "width": 3.4},
+    {"x": -145218.0, "z": 477402.0, "yaw_deg": 0.0, "length": 9.0, "width": 3.4},
+    {"x": -145520.0, "z": 477388.0, "yaw_deg": 90.0, "length": 8.0, "width": 3.4},
+    {"x": -145150.0, "z": 477360.0, "yaw_deg": 35.0, "length": 8.5, "width": 3.4}
+  ],
+  "bike_lanes": [
+    {"pts": [[-145560.0, 477385.0], [-145430.0, 477384.0], [-145365.0, 477385.0]]},
+    {"pts": [[-145235.0, 477395.0], [-145140.0, 477370.0], [-145020.0, 477345.0]]}
+  ],
+  "postboxes": [
+    {"x": -145440.0, "z": 477392.0, "yaw_deg": 90.0},
+    {"x": -145205.0, "z": 477420.0, "yaw_deg": 180.0}
+  ],
+  "signs": [
+    {"x": -145405.0, "z": 477390.0, "kind": "pedestrian", "yaw_deg": 90.0},
+    {"x": -145225.0, "z": 477388.0, "kind": "pedestrian", "yaw_deg": 270.0},
+    {"x": -145202.0, "z": 477455.0, "kind": "pedestrian", "yaw_deg": 0.0}
+  ]
+}

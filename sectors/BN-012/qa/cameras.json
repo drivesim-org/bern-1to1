@@ -1,0 +1,192 @@
+{
+  "sector_id": "BN-012",
+  "sector_name": "Rosengarten, Aargauerstalden & Obstberg North",
+  "matched_video_frames": 0,
+  "selected_video_refs": 0,
+  "shots": [
+    {
+      "name": "BN-012_hero_rosengarten",
+      "out": "BN-012_hero_rosengarten.jpg",
+      "pos": [
+        -145229.7,
+        590.35,
+        477039.9
+      ],
+      "target": [
+        -145161.7,
+        575.94,
+        476987.9
+      ],
+      "fov": 62.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -145229.7,
+      "py": 590.35,
+      "pz": 477039.9,
+      "yawDeg": 52.6
+    },
+    {
+      "name": "BN-012_hero_viktoria",
+      "out": "BN-012_hero_viktoria.jpg",
+      "pos": [
+        -145418.5,
+        581.02,
+        476845.2
+      ],
+      "target": [
+        -145350.5,
+        579.88,
+        476903.2
+      ],
+      "fov": 62.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -145418.5,
+      "py": 581.02,
+      "pz": 476845.2,
+      "yawDeg": 130.5
+    },
+    {
+      "name": "BN-012_street_00",
+      "out": "BN-012_street_00.jpg",
+      "pos": [
+        -145226.0,
+        570.82,
+        476975.0
+      ],
+      "target": [
+        -145250.0,
+        574.12,
+        476975.0
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -145226.0,
+      "py": 570.82,
+      "pz": 476975.0,
+      "yawDeg": 270.0
+    },
+    {
+      "name": "BN-012_street_01",
+      "out": "BN-012_street_01.jpg",
+      "pos": [
+        -144904.28,
+        581.44,
+        477150.84
+      ],
+      "target": [
+        -144904.3,
+        584.4,
+        477126.84
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -144904.28,
+      "py": 581.44,
+      "pz": 477150.84,
+      "yawDeg": 360.0
+    },
+    {
+      "name": "BN-012_street_02",
+      "out": "BN-012_street_02.jpg",
+      "pos": [
+        -144964.56,
+        579.81,
+        477096.93
+      ],
+      "target": [
+        -144940.56,
+        584.88,
+        477096.89
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -144964.56,
+      "py": 579.81,
+      "pz": 477096.93,
+      "yawDeg": 89.9
+    },
+    {
+      "name": "BN-012_aerial_se",
+      "out": "BN-012_aerial_se.jpg",
+      "pos": [
+        -144962.91,
+        821.12,
+        476687.91
+      ],
+      "target": [
+        -145250.0,
+        577.12,
+        476975.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -144962.91,
+      "py": 821.12,
+      "pz": 476687.91,
+      "yawDeg": 225.0
+    },
+    {
+      "name": "BN-012_aerial_nw",
+      "out": "BN-012_aerial_nw.jpg",
+      "pos": [
+        -145537.09,
+        821.12,
+        477262.09
+      ],
+      "target": [
+        -145250.0,
+        577.12,
+        476975.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -145537.09,
+      "py": 821.12,
+      "pz": 477262.09,
+      "yawDeg": 45.0
+    },
+    {
+      "name": "BN-012_night_qa",
+      "out": "BN-012_night_qa.jpg",
+      "pos": [
+        -145229.7,
+        590.35,
+        477039.9
+      ],
+      "target": [
+        -145161.7,
+        575.94,
+        476987.9
+      ],
+      "eye_above_ground": 2.0,
+      "target_above_ground": 3.5,
+      "fov": 62.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 22.5,
+      "px": -145229.7,
+      "py": 590.35,
+      "pz": 477039.9,
+      "yawDeg": 52.6
+    }
+  ]
+}

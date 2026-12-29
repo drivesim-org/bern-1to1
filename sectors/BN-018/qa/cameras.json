@@ -1,0 +1,148 @@
+{
+  "sector_id": "BN-018",
+  "sector_name": "Far West Ausserholligen & Europaplatz",
+  "matched_video_frames": 0,
+  "selected_video_refs": 0,
+  "shots": [
+    {
+      "name": "BN-018_street_00",
+      "out": "BN-018_street_00.jpg",
+      "pos": [
+        -148976.0,
+        583.64,
+        478600.0
+      ],
+      "target": [
+        -149000.0,
+        587.32,
+        478600.0
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -148976.0,
+      "py": 583.64,
+      "pz": 478600.0,
+      "yawDeg": 270.0
+    },
+    {
+      "name": "BN-018_street_01",
+      "out": "BN-018_street_01.jpg",
+      "pos": [
+        -149144.21,
+        555.48,
+        477774.42
+      ],
+      "target": [
+        -149146.14,
+        558.25,
+        477755.04
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -149144.21,
+      "py": 555.48,
+      "pz": 477774.42,
+      "yawDeg": 354.3
+    },
+    {
+      "name": "BN-018_street_02",
+      "out": "BN-018_street_02.jpg",
+      "pos": [
+        -148770.78,
+        542.48,
+        477755.95
+      ],
+      "target": [
+        -148761.78,
+        545.0,
+        477755.91
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 14.5,
+      "px": -148770.78,
+      "py": 542.48,
+      "pz": 477755.95,
+      "yawDeg": 89.8
+    },
+    {
+      "name": "BN-018_aerial_se",
+      "out": "BN-018_aerial_se.jpg",
+      "pos": [
+        -148097.73,
+        1374.32,
+        477697.73
+      ],
+      "target": [
+        -149000.0,
+        590.32,
+        478600.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -148097.73,
+      "py": 1374.32,
+      "pz": 477697.73,
+      "yawDeg": 225.0
+    },
+    {
+      "name": "BN-018_aerial_nw",
+      "out": "BN-018_aerial_nw.jpg",
+      "pos": [
+        -149902.27,
+        1374.32,
+        479502.27
+      ],
+      "target": [
+        -149000.0,
+        590.32,
+        478600.0
+      ],
+      "fov": 58.0,
+      "w": 1024,
+      "h": 576,
+      "hour": 14.5,
+      "px": -149902.27,
+      "py": 1374.32,
+      "pz": 479502.27,
+      "yawDeg": 45.0
+    },
+    {
+      "name": "BN-018_night_qa",
+      "out": "BN-018_night_qa.jpg",
+      "pos": [
+        -148976.0,
+        583.64,
+        478600.0
+      ],
+      "target": [
+        -149000.0,
+        587.32,
+        478600.0
+      ],
+      "eye_above_ground": 2.2,
+      "target_above_ground": 5.0,
+      "fov": 66.0,
+      "w": 960,
+      "h": 540,
+      "hour": 22.5,
+      "px": -148976.0,
+      "py": 583.64,
+      "pz": 478600.0,
+      "yawDeg": 270.0
+    }
+  ]
+}

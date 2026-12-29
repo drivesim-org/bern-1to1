@@ -1,0 +1,303 @@
+{
+  "sector_id": "BN-009",
+  "calibrated_from": "SWISSIMAGE 10cm ortho + BN-009 ground truth + walk_011 cut-stone walls (Kornhausbruecke, Kursaal Bern, Viktoriaplatz & Altenberg)",
+  "exclude_building_ids": [
+    "1239255",
+    "1239340"
+  ],
+  "sector_defaults": {
+    "wall_mat": "BernPlasterCream",
+    "plinth_mat": "BernSandstoneDark",
+    "roof_mat": "bern_roof_clay",
+    "shutter_mat": "BernShutterGreen",
+    "has_arcade": false
+  },
+  "by_street": {
+    "viktoriaplatz": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": true
+    },
+    "kornhausstrasse": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "schanzlistrasse": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGrey",
+      "has_arcade": false
+    },
+    "schänzlistrasse": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGrey",
+      "has_arcade": false
+    },
+    "schanzlihalde": {
+      "wall_mat": "BernPlasterOchre",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "schänzlihalde": {
+      "wall_mat": "BernPlasterOchre",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "altenbergstrasse": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "viktoriastrasse": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGrey",
+      "has_arcade": false
+    },
+    "rabbentalstrasse": {
+      "wall_mat": "BernPlasterSage",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "hochschulstrasse": {
+      "wall_mat": "BernPlasterWhite",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofFlatGravel",
+      "shutter_mat": "BernShutterGrey",
+      "has_arcade": false
+    },
+    "gotthelfstrasse": {
+      "wall_mat": "BernPlasterOchre",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    }
+  },
+  "retaining_walls": [
+    {
+      "pts": [
+        [-146118.0, 476916.0],
+        [-146145.0, 476948.0],
+        [-146176.0, 476978.0],
+        [-146205.0, 477004.0]
+      ],
+      "height": 1.8,
+      "thickness": 1.05,
+      "mat": "bern_sandstone_grey",
+      "railing": true
+    },
+    {
+      "pts": [
+        [-146025.0, 476958.0],
+        [-146046.0, 476991.0],
+        [-146062.0, 477028.0]
+      ],
+      "height": 1.9,
+      "thickness": 1.1,
+      "mat": "BernSandstoneDark",
+      "railing": true
+    },
+    {
+      "pts": [
+        [-146198.0, 477036.0],
+        [-146170.0, 477062.0],
+        [-146140.0, 477086.0]
+      ],
+      "height": 1.7,
+      "thickness": 0.95,
+      "mat": "bern_sandstone_grey",
+      "railing": true
+    },
+    {
+      "pts": [
+        [-146155.0, 477126.0],
+        [-146128.0, 477156.0],
+        [-146106.0, 477188.0]
+      ],
+      "height": 1.6,
+      "thickness": 0.9,
+      "mat": "bern_sandstone_grey",
+      "railing": true
+    },
+    {
+      "pts": [
+        [-146002.0, 477110.0],
+        [-146016.0, 477142.0],
+        [-146032.0, 477174.0]
+      ],
+      "height": 1.7,
+      "thickness": 0.95,
+      "mat": "BernSandstoneDark",
+      "railing": true
+    },
+    {
+      "pts": [
+        [-145942.0, 477072.0],
+        [-145962.0, 477106.0],
+        [-145982.0, 477138.0]
+      ],
+      "height": 1.8,
+      "thickness": 1.0,
+      "mat": "bern_sandstone_grey",
+      "railing": true
+    },
+    {
+      "pts": [
+        [-146082.0, 477050.0],
+        [-146092.0, 477082.0],
+        [-146098.0, 477114.0]
+      ],
+      "height": 1.9,
+      "thickness": 1.1,
+      "mat": "BernSandstoneDark",
+      "railing": true
+    },
+    {
+      "pts": [
+        [-145778.0, 476846.0],
+        [-145806.0, 476858.0],
+        [-145832.0, 476866.0]
+      ],
+      "height": 1.6,
+      "thickness": 0.9,
+      "mat": "bern_sandstone_grey",
+      "railing": true
+    }
+  ],
+  "crosswalks": [
+    {
+      "x": -145998.0,
+      "z": 476838.0,
+      "yaw_deg": 42.0,
+      "width": 8.0,
+      "length": 3.4
+    },
+    {
+      "x": -146045.0,
+      "z": 476872.0,
+      "yaw_deg": 18.0,
+      "width": 7.6,
+      "length": 3.4
+    },
+    {
+      "x": -145965.0,
+      "z": 476904.0,
+      "yaw_deg": -15.0,
+      "width": 7.8,
+      "length": 3.4
+    },
+    {
+      "x": -146082.0,
+      "z": 477236.0,
+      "yaw_deg": 12.0,
+      "width": 8.2,
+      "length": 3.6
+    },
+    {
+      "x": -145724.0,
+      "z": 476782.0,
+      "yaw_deg": 34.0,
+      "width": 8.2,
+      "length": 3.6
+    },
+    {
+      "x": -146102.0,
+      "z": 477002.0,
+      "yaw_deg": 12.0,
+      "width": 8.4,
+      "length": 3.6
+    }
+  ],
+  "bike_lanes": [
+    {
+      "pts": [
+        [-145982.0, 476824.0],
+        [-146008.0, 476885.0],
+        [-146032.0, 476965.0],
+        [-146062.0, 477095.0],
+        [-146084.0, 477235.0]
+      ]
+    },
+    {
+      "pts": [
+        [-146155.0, 476808.0],
+        [-146080.0, 476796.0],
+        [-145995.0, 476836.0]
+      ]
+    },
+    {
+      "pts": [
+        [-145668.0, 476746.0],
+        [-145718.0, 476772.0],
+        [-145778.0, 476824.0]
+      ]
+    }
+  ],
+  "postboxes": [
+    {
+      "x": -145986.0,
+      "z": 476854.0,
+      "yaw_deg": 48.0
+    },
+    {
+      "x": -146050.0,
+      "z": 476868.0,
+      "yaw_deg": 210.0
+    },
+    {
+      "x": -145724.0,
+      "z": 476774.0,
+      "yaw_deg": 125.0
+    }
+  ],
+  "signs": [
+    {
+      "x": -145985.0,
+      "z": 476845.0,
+      "yaw_deg": 42.0,
+      "style": "blue_pedestrian"
+    },
+    {
+      "x": -146048.0,
+      "z": 476878.0,
+      "yaw_deg": 18.0,
+      "style": "white_street"
+    },
+    {
+      "x": -146072.0,
+      "z": 477228.0,
+      "yaw_deg": 192.0,
+      "style": "blue_pedestrian"
+    },
+    {
+      "x": -145718.0,
+      "z": 476778.0,
+      "yaw_deg": 214.0,
+      "style": "white_street"
+    },
+    {
+      "x": -146108.0,
+      "z": 477006.0,
+      "yaw_deg": 12.0,
+      "style": "blue_pedestrian"
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "sector_id": "BN-010",
+  "calibrated_from": "SWISSIMAGE 10cm ortho + BN-010 ground truth (Lorrainebruecke, Kunstmuseum, Reitschule & Schuetzenmatte)",
+  "exclude_building_ids": [
+    "191681594",
+    "1230759",
+    "2244211",
+    "504011822"
+  ],
+  "sector_defaults": {
+    "wall_mat": "BernPlasterCream",
+    "plinth_mat": "BernSandstoneDark",
+    "roof_mat": "bern_roof_clay",
+    "shutter_mat": "BernShutterGreen",
+    "has_arcade": false
+  },
+  "by_street": {
+    "hodlerstrasse": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGrey",
+      "has_arcade": false
+    },
+    "speichergasse": {
+      "wall_mat": "bern_sandstone_grey",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "waisenhausplatz": {
+      "wall_mat": "BernPlasterOchre",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "neubrueckstrasse": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGrey",
+      "has_arcade": false
+    },
+    "neubrückstrasse": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGrey",
+      "has_arcade": false
+    },
+    "lorrainestrasse": {
+      "wall_mat": "BernPlasterWhite",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGrey",
+      "has_arcade": false
+    },
+    "aarbergergasse": {
+      "wall_mat": "bern_sandstone_grey",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "altenbergrain": {
+      "wall_mat": "BernPlasterSage",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "uferweg": {
+      "wall_mat": "BernPlasterRose",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGrey",
+      "has_arcade": false
+    }
+  },
+  "retaining_walls": [
+    {
+      "pts": [
+        [-146368.0, 477015.0],
+        [-146346.0, 476998.0],
+        [-146320.0, 476982.0]
+      ],
+      "height": 2.6,
+      "thickness": 0.65,
+      "mat": "BernRetainingConcrete",
+      "railing": true
+    },
+    {
+      "pts": [
+        [-146418.0, 477058.0],
+        [-146392.0, 477040.0],
+        [-146364.0, 477022.0]
+      ],
+      "height": 2.2,
+      "thickness": 0.65,
+      "mat": "bern_sandstone_grey",
+      "railing": true
+    },
+    {
+      "pts": [
+        [-146528.0, 476806.0],
+        [-146506.0, 476832.0],
+        [-146486.0, 476858.0]
+      ],
+      "height": 2.4,
+      "thickness": 0.65,
+      "mat": "BernRetainingConcrete",
+      "railing": true
+    }
+  ],
+  "crosswalks": [
+    {
+      "x": -146456.0,
+      "z": 477104.0,
+      "yaw_deg": 42.0,
+      "width": 7.6,
+      "length": 3.4
+    },
+    {
+      "x": -146524.0,
+      "z": 476968.0,
+      "yaw_deg": -42.0,
+      "width": 8.2,
+      "length": 3.6
+    },
+    {
+      "x": -146372.0,
+      "z": 476812.0,
+      "yaw_deg": -42.0,
+      "width": 8.2,
+      "length": 3.6
+    },
+    {
+      "x": -146422.0,
+      "z": 477196.0,
+      "yaw_deg": 12.0,
+      "width": 8.0,
+      "length": 3.4
+    }
+  ],
+  "bike_lanes": [
+    {
+      "pts": [
+        [-146530.0, 476962.0],
+        [-146482.0, 476922.0],
+        [-146382.0, 476832.0],
+        [-146358.0, 476810.0]
+      ]
+    },
+    {
+      "pts": [
+        [-146500.0, 477132.0],
+        [-146470.0, 477140.0],
+        [-146428.0, 477156.0]
+      ]
+    }
+  ],
+  "postboxes": [
+    {
+      "x": -146466.0,
+      "z": 477132.0,
+      "yaw_deg": 195.0
+    },
+    {
+      "x": -146398.0,
+      "z": 477184.0,
+      "yaw_deg": 10.0
+    }
+  ],
+  "signs": [
+    {
+      "x": -146464.0,
+      "z": 477126.0,
+      "yaw_deg": 225.0,
+      "style": "blue_pedestrian"
+    },
+    {
+      "x": -146532.0,
+      "z": 476956.0,
+      "yaw_deg": 135.0,
+      "style": "white_street"
+    },
+    {
+      "x": -146382.0,
+      "z": 476816.0,
+      "yaw_deg": 315.0,
+      "style": "blue_pedestrian"
+    }
+  ]
+}

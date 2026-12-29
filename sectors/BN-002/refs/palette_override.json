@@ -1,0 +1,125 @@
+{
+  "sector_id": "BN-002",
+  "calibrated_from": "Walk 016 / Marktgasse, Bundesplatz, Baerenplatz, Waisenhausplatz & Bundeshaus Ost/West geodata",
+  "exclude_building_ids": [
+    "2242547",
+    "2244315"
+  ],
+  "sector_defaults": {
+    "wall_mat": "bern_sandstone_grey",
+    "plinth_mat": "BernSandstoneDark",
+    "roof_mat": "bern_roof_clay",
+    "shutter_mat": "BernShutterGreen",
+    "has_arcade": true
+  },
+  "by_id": {
+    "2243898": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": null,
+      "has_arcade": false
+    },
+    "1230654": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": null,
+      "has_arcade": false
+    }
+  },
+  "by_street": {
+    "marktgasse": {
+      "wall_mat": "bern_sandstone_grey",
+      "plinth_mat": "bern_sandstone_grey",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": true
+    },
+    "spitalgasse": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "bern_sandstone_grey",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": true
+    },
+    "zeughausgasse": {
+      "wall_mat": "bern_sandstone_grey",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGrey",
+      "has_arcade": true
+    },
+    "amthausgasse": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "bundesplatz": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": null,
+      "has_arcade": false
+    },
+    "bundesgasse": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGrey",
+      "has_arcade": false
+    },
+    "kochergasse": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGrey",
+      "has_arcade": false
+    },
+    "schauplatzgasse": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": true
+    },
+    "waisenhausplatz": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "bern_sandstone_grey",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": true
+    },
+    "bärenplatz": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "bern_sandstone_grey",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": true
+    }
+  },
+  "crosswalks": [
+    {"x": -146425.0, "z": 477424.0, "yaw_deg": 90.0, "length": 8.5, "width": 3.4},
+    {"x": -146396.0, "z": 477425.0, "yaw_deg": 90.0, "length": 8.5, "width": 3.4},
+    {"x": -146410.0, "z": 477492.0, "yaw_deg": 0.0, "length": 9.0, "width": 3.4},
+    {"x": -146394.0, "z": 477518.0, "yaw_deg": 90.0, "length": 9.0, "width": 3.4},
+    {"x": -146495.0, "z": 477535.0, "yaw_deg": 0.0, "length": 8.5, "width": 3.4}
+  ],
+  "bike_lanes": [
+    {"pts": [[-146535.0, 477542.0], [-146455.0, 477540.0], [-146345.0, 477538.0]]},
+    {"pts": [[-146422.0, 477330.0], [-146420.0, 477410.0]]}
+  ],
+  "postboxes": [
+    {"x": -146432.0, "z": 477418.0, "yaw_deg": 90.0},
+    {"x": -146372.0, "z": 477525.0, "yaw_deg": 180.0},
+    {"x": -146312.0, "z": 477432.0, "yaw_deg": 0.0}
+  ],
+  "signs": [
+    {"x": -146436.0, "z": 477430.0, "kind": "tram", "yaw_deg": 90.0},
+    {"x": -146388.0, "z": 477416.0, "kind": "pedestrian", "yaw_deg": 270.0},
+    {"x": -146424.0, "z": 477522.0, "kind": "pedestrian", "yaw_deg": 180.0},
+    {"x": -146340.0, "z": 477562.0, "kind": "oneway", "yaw_deg": 90.0}
+  ]
+}

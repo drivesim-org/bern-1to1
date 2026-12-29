@@ -190,23 +190,26 @@ def audit_glb(path: Path, max_mib: float) -> dict:
 
 
 def check_overlaps(entries: list[dict]) -> list[str]:
-    all_masks: list[tuple[str, dict]] = []
+    all_masks: list[tuple[float, float, float, float, str]] = []
     for e in entries:
         eid = e.get("id", e.get("model", "unknown"))
         if e.get("masks"):
             for m in e["masks"]:
-                all_masks.append((eid, m))
+                all_masks.append((float(m["minX"]), float(m["maxX"]), float(m["minZ"]), float(m["maxZ"]), eid))
         elif e.get("mask"):
-            all_masks.append((eid, e["mask"]))
+            m = e["mask"]
+            all_masks.append((float(m["minX"]), float(m["maxX"]), float(m["minZ"]), float(m["maxZ"]), eid))
 
+    all_masks.sort(key=lambda t: t[0])
     overlaps: list[str] = []
     n = len(all_masks)
     for i in range(n):
-        id_a, a = all_masks[i]
-        ax0, ax1, az0, az1 = float(a["minX"]), float(a["maxX"]), float(a["minZ"]), float(a["maxZ"])
+        ax0, ax1, az0, az1, id_a = all_masks[i]
         for j in range(i + 1, n):
-            id_b, b = all_masks[j]
-            if min(ax1, float(b["maxX"])) > max(ax0, float(b["minX"])) + 0.05 and min(az1, float(b["maxZ"])) > max(az0, float(b["minZ"])) + 0.05:
+            bx0, bx1, bz0, bz1, id_b = all_masks[j]
+            if bx0 >= ax1 - 0.05:
+                break
+            if min(az1, bz1) > max(az0, bz0) + 0.05:
                 overlaps.append(f"{id_a} <-> {id_b}")
                 if len(overlaps) >= 30:
                     return overlaps
@@ -262,7 +265,10 @@ def main() -> None:
         sampler = get_sampler(sid)
         tier = int(sec["tier"]) if sec else 1
         max_mib = 3.45 if tier == 1 else 2.20
-        model = e.get("model", "")
+        glb_rel = e.get("glb") or e.get("model") or ""
+        model = Path(glb_rel).name
+        if not e.get("glb"):
+            global_issues.append(f"missing_glb_key:{e.get('id')}")
 
         if model in NATIVE_TREES:
             if e.get("masks") or e.get("mask"):

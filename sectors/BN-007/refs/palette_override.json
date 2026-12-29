@@ -1,0 +1,167 @@
+{
+  "sector_id": "BN-007",
+  "calibrated_from": "Walk 4/5/60/80 video contact sheet (warm ochre/sandstone facades, red/yellow Swiss cycling markings) + SWISSIMAGE 10cm ortho",
+  "exclude_building_ids": [
+    "2242684",
+    "1234597",
+    "1234581"
+  ],
+  "sector_defaults": {
+    "wall_mat": "BernPlasterCream",
+    "plinth_mat": "BernSandstoneDark",
+    "roof_mat": "bern_roof_clay",
+    "shutter_mat": "BernShutterGreen",
+    "has_arcade": false
+  },
+  "by_id": {
+    "1234581": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGrey",
+      "has_arcade": false
+    }
+  },
+  "by_street": {
+    "hirschengraben": {
+      "wall_mat": "BernPlasterOchre",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "effingerstrasse": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGrey",
+      "has_arcade": false
+    },
+    "monbijoustrasse": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "laupenstrasse": {
+      "wall_mat": "bern_sandstone_grey",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGrey",
+      "has_arcade": false
+    },
+    "taubenstrasse": {
+      "wall_mat": "bern_sandstone_warm",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "BernRoofSlate",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    },
+    "sulgeneckstrasse": {
+      "wall_mat": "BernPlasterOchre",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGrey",
+      "has_arcade": false
+    },
+    "rainmattstrasse": {
+      "wall_mat": "BernPlasterCream",
+      "plinth_mat": "BernSandstoneDark",
+      "roof_mat": "bern_roof_clay",
+      "shutter_mat": "BernShutterGreen",
+      "has_arcade": false
+    }
+  },
+  "crosswalks": [
+    {
+      "x": -146912.0,
+      "z": 477720.0,
+      "yaw_deg": 24.0,
+      "width": 7.5,
+      "length": 4.0,
+      "style": "swiss_yellow"
+    },
+    {
+      "x": -146848.0,
+      "z": 477718.0,
+      "yaw_deg": 18.0,
+      "width": 8.0,
+      "length": 4.0,
+      "style": "swiss_yellow"
+    },
+    {
+      "x": -146778.0,
+      "z": 477724.0,
+      "yaw_deg": 15.0,
+      "width": 7.5,
+      "length": 4.0,
+      "style": "swiss_yellow"
+    },
+    {
+      "x": -146955.0,
+      "z": 477736.0,
+      "yaw_deg": 86.0,
+      "width": 7.0,
+      "length": 3.8,
+      "style": "swiss_yellow"
+    }
+  ],
+  "bike_lanes": [
+    {
+      "style": "dashed_yellow",
+      "pts": [
+        [-146955.0, 477712.0],
+        [-146910.0, 477716.0],
+        [-146840.0, 477714.0],
+        [-146760.0, 477718.0]
+      ]
+    },
+    {
+      "style": "dashed_yellow",
+      "pts": [
+        [-146828.0, 477940.0],
+        [-146812.0, 477860.0],
+        [-146795.0, 477780.0]
+      ]
+    }
+  ],
+  "postboxes": [
+    {
+      "x": -146902.0,
+      "z": 477726.0,
+      "yaw_deg": 200.0
+    },
+    {
+      "x": -146832.0,
+      "z": 477746.0,
+      "yaw_deg": 105.0
+    }
+  ],
+  "signs": [
+    {
+      "x": -146918.0,
+      "z": 477731.0,
+      "yaw_deg": 210.0,
+      "style": "blue_pedestrian"
+    },
+    {
+      "x": -146842.0,
+      "z": 477732.0,
+      "yaw_deg": 170.0,
+      "style": "white_street"
+    },
+    {
+      "x": -146778.0,
+      "z": 477738.0,
+      "yaw_deg": 140.0,
+      "style": "blue_pedestrian"
+    },
+    {
+      "x": -146938.0,
+      "z": 477768.0,
+      "yaw_deg": 260.0,
+      "style": "white_street"
+    }
+  ]
+}

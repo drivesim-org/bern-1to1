@@ -153,7 +153,9 @@ def register_bern_materials(scene: MapScene) -> None:
         "bern_sandstone_grey": (sand_grey, 0.86, 0.0, 0.20),
         "bern_sandstone_warm": (sand_warm, 0.84, 0.0, 0.20),
         "bern_cobble_altstadt": (cobble_alt, 0.88, 0.0, 0.18),
+        "bern_cobble_bsetzistei": (cobble_alt, 0.88, 0.0, 0.18),
         "bern_roof_clay": (roof_clay, 0.82, 0.0, 0.22),
+        "bern_roof_clay_red": (roof_clay, 0.82, 0.0, 0.22),
     }
     if not getattr(mb, "_bern_hooked", False):
         orig_get = mb.get
@@ -193,17 +195,18 @@ def register_bern_materials(scene: MapScene) -> None:
 
     # Authentic linear RGB solid materials for Bern architecture & Swiss streetscape
     solids = {
-        "BernSandstoneDark": ((0.20, 0.20, 0.17), 0.88, 0.0, 0.18),
-        "BernSandstoneTrim": ((0.40, 0.39, 0.34), 0.82, 0.0, 0.22),
-        "BernPlasterCream": ((0.72, 0.67, 0.56), 0.86, 0.0, 0.20),
-        "BernPlasterOchre": ((0.64, 0.51, 0.30), 0.85, 0.0, 0.20),
-        "BernPlasterTerracotta": ((0.55, 0.32, 0.22), 0.86, 0.0, 0.20),
-        "BernPlasterSage": ((0.44, 0.50, 0.43), 0.86, 0.0, 0.20),
-        "BernPlasterGrey": ((0.52, 0.52, 0.50), 0.86, 0.0, 0.20),
-        "BernPlasterRose": ((0.66, 0.48, 0.44), 0.86, 0.0, 0.20),
-        "BernPlasterWhite": ((0.82, 0.80, 0.76), 0.84, 0.0, 0.22),
-        "BernRoofSlate": ((0.14, 0.15, 0.17), 0.76, 0.05, 0.25),
-        "BernRoofFlatGravel": ((0.30, 0.30, 0.29), 0.90, 0.0, 0.16),
+        "BernSandstoneDark": ((0.38, 0.36, 0.32), 0.86, 0.0, 0.20),
+        "BernArcadeVault": ((0.22, 0.21, 0.19), 0.88, 0.0, 0.18),
+        "BernSandstoneTrim": ((0.46, 0.45, 0.40), 0.82, 0.0, 0.22),
+        "BernPlasterCream": ((0.76, 0.71, 0.60), 0.86, 0.0, 0.20),
+        "BernPlasterOchre": ((0.68, 0.56, 0.34), 0.85, 0.0, 0.20),
+        "BernPlasterTerracotta": ((0.58, 0.35, 0.24), 0.86, 0.0, 0.20),
+        "BernPlasterSage": ((0.48, 0.54, 0.47), 0.86, 0.0, 0.20),
+        "BernPlasterGrey": ((0.58, 0.58, 0.56), 0.86, 0.0, 0.20),
+        "BernPlasterRose": ((0.68, 0.51, 0.47), 0.86, 0.0, 0.20),
+        "BernPlasterWhite": ((0.84, 0.82, 0.78), 0.84, 0.0, 0.22),
+        "BernRoofSlate": ((0.20, 0.21, 0.24), 0.74, 0.05, 0.25),
+        "BernRoofFlatGravel": ((0.46, 0.45, 0.43), 0.88, 0.0, 0.16),
         "BernCopperPatina": ((0.20, 0.46, 0.39), 0.52, 0.35, 0.42),
         "BernShutterGreen": ((0.06, 0.20, 0.11), 0.68, 0.0, 0.26),
         "BernShutterGrey": ((0.42, 0.44, 0.46), 0.70, 0.0, 0.26),
@@ -478,7 +481,7 @@ def add_bern_polygon_building(
                 u_b = (bi + 1) * bay_w - 0.42
                 if u_b - u_a < 1.2:
                     continue
-                # Recessed dark arcade opening plane (+0.04m proud of wall so zero Z-fighting)
+                # Recessed warm shadowed sandstone Lauben arcade opening + illuminated Swiss shopfront glazing
                 ox0, oz0 = x0 + ux * u_a + nx * 0.05, z0 + uz * u_a + nz * 0.05
                 ox1, oz1 = x0 + ux * u_b + nx * 0.05, z0 + uz * u_b + nz * 0.05
                 m.add_quad_auto_uv(
@@ -486,9 +489,22 @@ def add_bern_polygon_building(
                     loc(ox1, y_base + 0.05, oz1),
                     loc(ox1, y_arch_top - 0.35, oz1),
                     loc(ox0, y_arch_top - 0.35, oz0),
-                    "SpandrelPanelDE",
+                    "BernArcadeVault",
                     uv_scale=2.0,
                 )
+                # Shopfront vitrine window inside the arcade bay (glows warmly at night via THA7WindowAtlasDE)
+                su0, su1 = u_a + 0.22, u_b - 0.22
+                if su1 > su0 + 0.6:
+                    sx0, sz0 = x0 + ux * su0 + nx * 0.08, z0 + uz * su0 + nz * 0.08
+                    sx1, sz1 = x0 + ux * su1 + nx * 0.08, z0 + uz * su1 + nz * 0.08
+                    m.add_quad_auto_uv(
+                        loc(sx0, y_base + 0.55, sz0),
+                        loc(sx1, y_base + 0.55, sz1),
+                        loc(sx1, y_arch_top - 0.72, sz1),
+                        loc(sx0, y_arch_top - 0.72, sz0),
+                        "THA7WindowAtlasDE",
+                        uv_scale=2.2,
+                    )
                 # Rusticated sandstone pier pilaster flanking the arch
                 pier_u0 = bi * bay_w
                 pier_u1 = bi * bay_w + 0.48
@@ -514,18 +530,18 @@ def add_bern_polygon_building(
                     uv_scale=1.5,
                 )
 
-        # Windows + stone sills + optional 3D wooden louvered shutters on faces >= 3.2 m
-        if with_windows and edge_len >= 3.2 and eave_h >= 4.2:
-            bays = max(1, min(10, int(round((edge_len - 1.2) / 2.65))))
-            win_w = min(1.22, (edge_len - 0.9) / max(1, bays) * 0.52)
+        # Windows + stone sills + optional 3D wooden louvered shutters on faces >= 3.8 m
+        if with_windows and edge_len >= 3.8 and eave_h >= 4.2:
+            bays = max(1, min(6, int(round((edge_len - 1.2) / 3.25))))
+            win_w = min(1.22, (edge_len - 0.9) / max(1, bays) * 0.50)
             win_h = 1.55
             start_y = y_base + (4.35 if has_arcade else 1.45)
             usable_h = max(0.0, y_eave - 0.75 - start_y)
-            n_win_floors = max(1, min(floors, int(usable_h / 2.85) + 1)) if usable_h >= 1.2 else 0
+            n_win_floors = max(1, min(6, floors, int(usable_h / 2.95) + 1)) if usable_h >= 1.2 else 0
             floor_step = usable_h / max(1, n_win_floors) if n_win_floors > 1 else 3.0
 
             for fl in range(n_win_floors):
-                wy0 = start_y + fl * min(3.25, max(2.65, floor_step))
+                wy0 = start_y + fl * min(3.30, max(2.75, floor_step))
                 wy1 = wy0 + win_h
                 if wy1 > y_eave - 0.45:
                     break
@@ -555,22 +571,11 @@ def add_bern_polygon_building(
                         "THA7WindowAtlasDE",
                         uv_scale=2.2,
                     )
-                    # Stone windowsill (+0.11m)
-                    sx0, sz0 = x0 + ux * (ua - 0.10) + nx * 0.11, z0 + uz * (ua - 0.10) + nz * 0.11
-                    sx1, sz1 = x0 + ux * (ub + 0.10) + nx * 0.11, z0 + uz * (ub + 0.10) + nz * 0.11
-                    m.add_quad_auto_uv(
-                        loc(sx0, wy0 - 0.14, sz0),
-                        loc(sx1, wy0 - 0.14, sz1),
-                        loc(sx1, wy0 - 0.03, sz1),
-                        loc(sx0, wy0 - 0.03, sz0),
-                        "BernSandstoneTrim",
-                        uv_scale=1.0,
-                    )
-                    # Iconic Bernese wooden louvered shutters flanking window (when enough spacing)
-                    if shutter_mat and (edge_len / bays) >= win_w * 1.95:
-                        sh_w = win_w * 0.42
+                    # Iconic Bernese wooden louvered shutters flanking window on major street facades
+                    if shutter_mat and edge_len >= 6.0 and (edge_len / bays) >= win_w * 2.05:
+                        sh_w = win_w * 0.40
                         for su0, su1 in ((ua - 0.09 - sh_w, ua - 0.09), (ub + 0.09, ub + 0.09 + sh_w)):
-                            if su0 < 0.12 or su1 > edge_len - 0.12:
+                            if su0 < 0.14 or su1 > edge_len - 0.14:
                                 continue
                             hx0, hz0 = x0 + ux * su0 + nx * 0.075, z0 + uz * su0 + nz * 0.075
                             hx1, hz1 = x0 + ux * su1 + nx * 0.075, z0 + uz * su1 + nz * 0.075
@@ -584,13 +589,15 @@ def add_bern_polygon_building(
                             )
 
     # 2. Roof geometry matching Stadt Bern `dachtyp` + overhanging Bernese eaves!
-    # Expand eave polygon outward by 0.42 m for pitched roofs
+    # Always pass real planar meter-scaled UVs (never uvs=None -> (0,0) dark tile border!)
     is_flat = "flach" in st["roof_type"] or (y_ridge - y_eave) < 0.85
     if is_flat:
-        # Flat roof cap + parapet rim
+        # Flat roof cap (strictly +Z upward normal + real planar UVs + Swiss gravel roof!) + parapet rim
         parapet_h = 0.55
-        pts_top = [loc(x, y_eave + 0.05, z) for x, z in reversed(poly)]
-        m.add_poly_world(pts_top, roof_mat)
+        flat_mat = "BernRoofFlatGravel"
+        pts_top = [loc(x, y_eave + 0.06, z) for x, z in poly]
+        uvs_top = [((x - cx) * 0.35, (z - cz) * 0.35) for x, z in poly]
+        m.add_poly_world(pts_top, flat_mat, uvs=uvs_top)
         for i in range(n):
             x0, z0 = poly[i]
             x1, z1 = poly[(i + 1) % n]
@@ -610,48 +617,79 @@ def add_bern_polygon_building(
             vl = max(1.0, math.hypot(vx, vz))
             eave_poly.append((x + vx / vl * 0.42, z + vz / vl * 0.42))
 
-        # PCA principal axis of footprint for ridge segment (much better than naive pyramid!)
-        pts_arr = np.array(eave_poly, dtype=np.float64)
-        centered = pts_arr - pts_arr.mean(axis=0)
-        cov = np.cov(centered.T) if len(eave_poly) >= 3 else np.eye(2)
-        evals, evecs = np.linalg.eigh(cov)
-        axis = evecs[:, 1]  # major axis unit vector (ax, az)
-        proj = centered @ axis
-        p_min, p_max = float(proj.min()), float(proj.max())
-        span_major = p_max - p_min
-        perp = evecs[:, 0]
-        span_minor = float((centered @ perp).max() - (centered @ perp).min())
-
-        # Ridge inset: hipped/Bernese roof pulls ridge ends inward by ~0.35 * minor span
-        inset = min(span_major * 0.35, span_minor * 0.38)
-        r_len = max(0.2, (span_major * 0.5) - inset)
-        r0 = (cx - axis[0] * r_len, cz - axis[1] * r_len)
-        r1 = (cx + axis[0] * r_len, cz + axis[1] * r_len)
-
-        for i in range(n):
-            x0, z0 = eave_poly[i]
-            x1, z1 = eave_poly[(i + 1) % n]
-            # Snap each eave vertex to its closer ridge endpoint to form crisp hipped/gabled roof facets
-            t0 = (x0 - cx) * axis[0] + (z0 - cz) * axis[1]
-            t1 = (x1 - cx) * axis[0] + (z1 - cz) * axis[1]
-            rp0 = r0 if t0 < 0 else r1
-            rp1 = r0 if t1 < 0 else r1
-            if rp0 == rp1:
-                # Triangle facet to ridge endpoint
-                m.add_poly_world(
-                    [loc(x0, y_eave, z0), loc(x1, y_eave, z1), loc(rp0[0], y_ridge, rp0[1])],
-                    roof_mat,
-                )
-            else:
-                # Quad roof slope along ridge!
+        if n > 6:
+            # Complex L/U/courtyard footprint: crisp inset-mansard/hipped apron + raised ridge cap (zero bowtie facets!)
+            pts_in = []
+            for x, z in poly:
+                vx, vz = cx - x, cz - z
+                vl = max(1.0, math.hypot(vx, vz))
+                step = min(2.4, vl * 0.35)
+                pts_in.append((x + vx / vl * step, z + vz / vl * step))
+            y_cap = min(y_ridge, y_eave + 2.6)
+            for i in range(n):
+                x0, z0 = eave_poly[i]
+                x1, z1 = eave_poly[(i + 1) % n]
+                ix0, iz0 = pts_in[i]
+                ix1, iz1 = pts_in[(i + 1) % n]
                 m.add_quad_auto_uv(
                     loc(x0, y_eave, z0),
                     loc(x1, y_eave, z1),
-                    loc(rp1[0], y_ridge, rp1[1]),
-                    loc(rp0[0], y_ridge, rp0[1]),
+                    loc(ix1, y_cap, iz1),
+                    loc(ix0, y_cap, iz0),
                     roof_mat,
-                    uv_scale=2.2,
+                    uv_scale=0.45,
+                    force_up=True,
                 )
+            pts_top = [loc(x, y_cap, z) for x, z in pts_in]
+            uvs_top = [((x - cx) * 0.45, (z - cz) * 0.45) for x, z in pts_in]
+            m.add_poly_world(pts_top, roof_mat, uvs=uvs_top)
+        else:
+            # PCA principal axis of footprint for clean hipped/gabled Bernese roof
+            pts_arr = np.array(eave_poly, dtype=np.float64)
+            centered = pts_arr - pts_arr.mean(axis=0)
+            cov = np.cov(centered.T) if len(eave_poly) >= 3 else np.eye(2)
+            evals, evecs = np.linalg.eigh(cov)
+            axis = evecs[:, 1]
+            proj = centered @ axis
+            p_min, p_max = float(proj.min()), float(proj.max())
+            span_major = p_max - p_min
+            perp = evecs[:, 0]
+            span_minor = float((centered @ perp).max() - (centered @ perp).min())
+
+            inset = min(span_major * 0.35, span_minor * 0.38)
+            r_len = max(0.2, (span_major * 0.5) - inset)
+            r0 = (cx - axis[0] * r_len, cz - axis[1] * r_len)
+            r1 = (cx + axis[0] * r_len, cz + axis[1] * r_len)
+
+            def _ensure_up_with_uv(pts3, uvs3):
+                ax_, ay_ = pts3[1][0] - pts3[0][0], pts3[1][1] - pts3[0][1]
+                bx_, by_ = pts3[2][0] - pts3[0][0], pts3[2][1] - pts3[0][1]
+                if ax_ * by_ - ay_ * bx_ < 0.0:
+                    return list(reversed(pts3)), list(reversed(uvs3))
+                return pts3, uvs3
+
+            for i in range(n):
+                x0, z0 = eave_poly[i]
+                x1, z1 = eave_poly[(i + 1) % n]
+                t0 = (x0 - cx) * axis[0] + (z0 - cz) * axis[1]
+                t1 = (x1 - cx) * axis[0] + (z1 - cz) * axis[1]
+                rp0 = r0 if t0 < 0 else r1
+                rp1 = r0 if t1 < 0 else r1
+                if rp0 == rp1:
+                    tri_p = [loc(x0, y_eave, z0), loc(x1, y_eave, z1), loc(rp0[0], y_ridge, rp0[1])]
+                    tri_uv = [((x0 - cx) * 0.45, (z0 - cz) * 0.45), ((x1 - cx) * 0.45, (z1 - cz) * 0.45), ((rp0[0] - cx) * 0.45, (rp0[1] - cz) * 0.45)]
+                    tri_p, tri_uv = _ensure_up_with_uv(tri_p, tri_uv)
+                    m.add_poly_world(tri_p, roof_mat, uvs=tri_uv)
+                else:
+                    m.add_quad_auto_uv(
+                        loc(x0, y_eave, z0),
+                        loc(x1, y_eave, z1),
+                        loc(rp1[0], y_ridge, rp1[1]),
+                        loc(rp0[0], y_ridge, rp0[1]),
+                        roof_mat,
+                        uv_scale=0.45,
+                        force_up=True,
+                    )
 
     # 3. Register tight surgical mask (clipped strictly inside sector_bbox!) + collisionBox
     xs = [p[0] for p in poly]
@@ -690,19 +728,43 @@ def add_bern_polygon_building(
     return True
 
 
-def make_disjoint_masks(masks: list[dict], sector_bbox: list[float]) -> list[dict]:
-    """Merge overlapping masks within one GLB and clip strictly inside sector_bbox so mask_overlaps == 0."""
+def make_disjoint_masks(masks: list[dict], sector_bbox: list[float], avoid_masks: list[dict] | None = None) -> list[dict]:
+    """Merge overlapping masks within one GLB and clip strictly inside sector_bbox so mask_overlaps == 0,
+    never merging across or intruding into any `avoid_masks` (e.g. bespoke hero landmark masks)."""
     sx0, sz0, sx1, sz1 = sector_bbox
+    def _norm_box(m) -> tuple[float, float, float, float]:
+        if isinstance(m, (list, tuple)) and len(m) >= 4:
+            return float(m[0]), float(m[2]), float(m[1]), float(m[3])
+        x0 = float(m["minX"] if "minX" in m else m["x0"])
+        x1 = float(m["maxX"] if "maxX" in m else m["x1"])
+        z0 = float(m["minZ"] if "minZ" in m else m["z0"])
+        z1 = float(m["maxZ"] if "maxZ" in m else m["z1"])
+        return min(x0, x1), max(x0, x1), min(z0, z1), max(z0, z1)
+
+    avoid = []
+    for hm in (avoid_masks or []):
+        ax0, ax1, az0, az1 = _norm_box(hm)
+        avoid.append({"minX": ax0, "maxX": ax1, "minZ": az0, "maxZ": az1})
+
+    def _hits_avoid(box: dict) -> bool:
+        for hm in avoid:
+            if min(box["maxX"], hm["maxX"]) > max(box["minX"], hm["minX"]) + 0.02 and min(box["maxZ"], hm["maxZ"]) > max(box["minZ"], hm["minZ"]) + 0.02:
+                return True
+        return False
+
     clipped = []
     for m in masks:
-        x0 = max(sx0 + 0.05, float(m["minX"]))
-        x1 = min(sx1 - 0.05, float(m["maxX"]))
-        z0 = max(sz0 + 0.05, float(m["minZ"]))
-        z1 = min(sz1 - 0.05, float(m["maxZ"]))
+        mx0, mx1, mz0, mz1 = _norm_box(m)
+        x0 = max(sx0 + 0.05, mx0)
+        x1 = min(sx1 - 0.05, mx1)
+        z0 = max(sz0 + 0.05, mz0)
+        z1 = min(sz1 - 0.05, mz1)
         if x1 > x0 + 0.3 and z1 > z0 + 0.3:
-            clipped.append({"minX": round(x0, 2), "maxX": round(x1, 2), "minZ": round(z0, 2), "maxZ": round(z1, 2)})
+            cand = {"minX": round(x0, 2), "maxX": round(x1, 2), "minZ": round(z0, 2), "maxZ": round(z1, 2)}
+            if not _hits_avoid(cand):
+                clipped.append(cand)
 
-    # Iteratively union any overlapping boxes inside this single entry
+    # Iteratively union any overlapping boxes inside this single entry (skipping merges that would hit avoid_masks!)
     merged = True
     while merged:
         merged = False
@@ -718,15 +780,22 @@ def make_disjoint_masks(masks: list[dict], sector_bbox: list[float]) -> list[dic
                     continue
                 b = clipped[j]
                 if min(a["maxX"], b["maxX"]) > max(a["minX"], b["minX"]) + 0.02 and min(a["maxZ"], b["maxZ"]) > max(a["minZ"], b["minZ"]) + 0.02:
-                    a["minX"] = round(min(a["minX"], b["minX"]), 2)
-                    a["maxX"] = round(max(a["maxX"], b["maxX"]), 2)
-                    a["minZ"] = round(min(a["minZ"], b["minZ"]), 2)
-                    a["maxZ"] = round(max(a["maxZ"], b["maxZ"]), 2)
-                    used[j] = True
-                    merged = True
+                    u = {
+                        "minX": round(min(a["minX"], b["minX"]), 2),
+                        "maxX": round(max(a["maxX"], b["maxX"]), 2),
+                        "minZ": round(min(a["minZ"], b["minZ"]), 2),
+                        "maxZ": round(max(a["maxZ"], b["maxZ"]), 2),
+                    }
+                    if not _hits_avoid(u):
+                        a = u
+                        used[j] = True
+                        merged = True
+                    else:
+                        # Drop the smaller overlapping box rather than spanning across a hero monument
+                        used[j] = True
             out.append(a)
         clipped = out
-    return clipped
+    return [c for c in clipped if not _hits_avoid(c)]
 
 
 def register_bern_sector_entries(sector_id: str, entries: list[dict]) -> None:
@@ -740,7 +809,7 @@ def register_bern_sector_entries(sector_id: str, entries: list[dict]) -> None:
                 if target_path.exists():
                     doc = json.loads(target_path.read_text(encoding="utf-8"))
                 else:
-                    doc = {"version": 2, "region": "ch-bern", "buildings": [], "decals": []}
+                    doc = {"version": 1, "region": "ch-bern", "buildings": [], "decals": []}
                 kept = [b for b in doc.get("buildings", []) if b.get("sectorId") != sector_id]
                 kept.extend(entries)
                 doc["buildings"] = kept
@@ -775,6 +844,7 @@ def export_bern_scene_glb(
     sector_bbox: list[float],
     max_mib: float = 3.45,
     radius: float = 480.0,
+    avoid_masks: list[dict] | None = None,
 ) -> dict:
     """Export a MapScene directly to `qa_data_root/game_assets/landmarks/<block_id>.glb`,
     compact & validate baseline SOF0/PNG/0-Draco/size limits, and return a clean DriveSim
@@ -794,48 +864,75 @@ def export_bern_scene_glb(
     obj.select_set(True)
     bpy.context.view_layer.objects.active = obj
 
-    bpy.ops.export_scene.gltf(
-        filepath=str(raw_glb),
-        export_format="GLB",
-        use_selection=True,
-        export_materials="EXPORT",
-        export_texcoords=True,
-        export_normals=True,
-        export_draco_mesh_compression_enable=False,
-        export_yup=True,
-    )
-    raw_sz, cmp_sz = fsb_utils.compact_and_validate_glb(
-        str(raw_glb),
-        str(out_glb),
-        max_mb=max_mib,
-        max_opaque_side=512,
-        max_alpha_side=512,
-        jpeg_quality=84,
-    )
-    if raw_glb.exists():
-        raw_glb.unlink()
+    try:
+        bpy.ops.export_scene.gltf(
+            filepath=str(raw_glb),
+            export_format="GLB",
+            use_selection=True,
+            export_materials="EXPORT",
+            export_texcoords=True,
+            export_normals=True,
+            export_draco_mesh_compression_enable=False,
+            export_yup=True,
+        )
+        raw_sz, cmp_sz = fsb_utils.compact_and_validate_glb(
+            str(raw_glb),
+            str(out_glb),
+            max_mb=max_mib,
+            max_opaque_side=512,
+            max_alpha_side=512,
+            jpeg_quality=84,
+        )
+    finally:
+        if raw_glb.exists():
+            raw_glb.unlink()
 
-    disjoint_masks = make_disjoint_masks(scene.masks, sector_bbox)
+    disjoint_masks = make_disjoint_masks(scene.masks, sector_bbox, avoid_masks=avoid_masks)
+    norm_cboxes = []
+    for cb in (scene.collision_boxes or []):
+        if not isinstance(cb, dict):
+            continue
+        if "cx" in cb and "cz" in cb:
+            nc = dict(cb)
+        else:
+            x0 = float(cb.get("minX", cb.get("x0", 0.0)))
+            x1 = float(cb.get("maxX", cb.get("x1", x0)))
+            z0 = float(cb.get("minZ", cb.get("z0", 0.0)))
+            z1 = float(cb.get("maxZ", cb.get("z1", z0)))
+            nc = {
+                "cx": round(0.5 * (x0 + x1), 2),
+                "cz": round(0.5 * (z0 + z1), 2),
+                "hx": round(max(0.25, 0.5 * abs(x1 - x0)), 2),
+                "hz": round(max(0.25, 0.5 * abs(z1 - z0)), 2),
+            }
+            if "minY" in cb or "y0" in cb:
+                nc["minY"] = round(float(cb.get("minY", cb.get("y0", 0.0))), 2)
+            if "maxY" in cb or "y1" in cb:
+                nc["maxY"] = round(float(cb.get("maxY", cb.get("y1", 10.0))), 2)
+        if hasattr(scene, "is_asphalt") and scene.is_asphalt(float(nc["cx"]), float(nc["cz"])):
+            continue
+        norm_cboxes.append(nc)
+
     entry = {
         "id": block_id,
         "sectorId": sector_id,
         "region": "ch-bern",
         "name": display_name,
-        "model": out_glb.name,
+        "glb": f"landmarks/{out_glb.name}",
         "x": round(scene.anchor_x, 2),
-        "y": round(scene.anchor_y, 2),
         "z": round(scene.anchor_z, 2),
+        "yOffset": 0.0,
         "groundAnchor": [round(scene.anchor_x, 2), round(scene.anchor_z, 2)],
         "yawDeg": 0.0,
         "scale": 1.0,
         "radius": float(radius),
         "masks": disjoint_masks,
-        "collisionBoxes": scene.collision_boxes,
+        "collisionBoxes": norm_cboxes,
     }
     print(
         f"[bern_kit] Exported {out_glb.name}: {cmp_sz/1048576:.2f} MiB "
         f"(raw {raw_sz/1048576:.2f} MiB) | tris={scene.mesh.triangle_count()} "
-        f"| masks={len(disjoint_masks)} | cboxes={len(scene.collision_boxes)}",
+        f"| masks={len(disjoint_masks)} | cboxes={len(norm_cboxes)}",
         flush=True,
     )
     return entry

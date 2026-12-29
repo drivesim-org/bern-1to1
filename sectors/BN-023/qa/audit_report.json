@@ -1,0 +1,312 @@
+{
+  "scope": "BN-023",
+  "ok": true,
+  "entries_checked": 173,
+  "glbs_checked": 33,
+  "total_triangles": 555127,
+  "total_size_mib": 37.545,
+  "global_issues": [],
+  "mask_overlaps": [],
+  "mask_oob": [],
+  "road_hits": [],
+  "tree_mask_issues": [],
+  "glbs": [
+    {
+      "file": "bn023_b00.glb",
+      "size_mib": 1.456,
+      "triangles": 21486,
+      "images": 3,
+      "materials": 12,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b01.glb",
+      "size_mib": 1.41,
+      "triangles": 21077,
+      "images": 2,
+      "materials": 8,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b02.glb",
+      "size_mib": 0.662,
+      "triangles": 9584,
+      "images": 2,
+      "materials": 8,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b03.glb",
+      "size_mib": 0.64,
+      "triangles": 9226,
+      "images": 2,
+      "materials": 10,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b04.glb",
+      "size_mib": 1.123,
+      "triangles": 16407,
+      "images": 4,
+      "materials": 11,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b05.glb",
+      "size_mib": 1.488,
+      "triangles": 22117,
+      "images": 2,
+      "materials": 17,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b06.glb",
+      "size_mib": 1.628,
+      "triangles": 24250,
+      "images": 2,
+      "materials": 16,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b07.glb",
+      "size_mib": 1.519,
+      "triangles": 22652,
+      "images": 2,
+      "materials": 12,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b08.glb",
+      "size_mib": 1.5,
+      "triangles": 22410,
+      "images": 2,
+      "materials": 10,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b09.glb",
+      "size_mib": 1.124,
+      "triangles": 16705,
+      "images": 2,
+      "materials": 8,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b10.glb",
+      "size_mib": 1.106,
+      "triangles": 16485,
+      "images": 2,
+      "materials": 8,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b11.glb",
+      "size_mib": 0.775,
+      "triangles": 11349,
+      "images": 2,
+      "materials": 8,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b12.glb",
+      "size_mib": 1.863,
+      "triangles": 27987,
+      "images": 2,
+      "materials": 11,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b13.glb",
+      "size_mib": 0.992,
+      "triangles": 14612,
+      "images": 2,
+      "materials": 11,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b14.glb",
+      "size_mib": 0.616,
+      "triangles": 8878,
+      "images": 2,
+      "materials": 8,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b15.glb",
+      "size_mib": 0.966,
+      "triangles": 14272,
+      "images": 2,
+      "materials": 8,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b16.glb",
+      "size_mib": 0.669,
+      "triangles": 9623,
+      "images": 2,
+      "materials": 10,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b17.glb",
+      "size_mib": 1.714,
+      "triangles": 25354,
+      "images": 4,
+      "materials": 18,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b18.glb",
+      "size_mib": 1.308,
+      "triangles": 19243,
+      "images": 3,
+      "materials": 15,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b19.glb",
+      "size_mib": 1.454,
+      "triangles": 21805,
+      "images": 2,
+      "materials": 8,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b20.glb",
+      "size_mib": 1.219,
+      "triangles": 18265,
+      "images": 2,
+      "materials": 8,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b21.glb",
+      "size_mib": 1.021,
+      "triangles": 14911,
+      "images": 4,
+      "materials": 10,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b22.glb",
+      "size_mib": 0.613,
+      "triangles": 8913,
+      "images": 2,
+      "materials": 8,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b23.glb",
+      "size_mib": 0.614,
+      "triangles": 8893,
+      "images": 2,
+      "materials": 8,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b24.glb",
+      "size_mib": 1.263,
+      "triangles": 18553,
+      "images": 3,
+      "materials": 11,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b25.glb",
+      "size_mib": 1.109,
+      "triangles": 16491,
+      "images": 2,
+      "materials": 8,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b26.glb",
+      "size_mib": 0.958,
+      "triangles": 14134,
+      "images": 2,
+      "materials": 11,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b27.glb",
+      "size_mib": 1.436,
+      "triangles": 21406,
+      "images": 2,
+      "materials": 16,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b28.glb",
+      "size_mib": 0.97,
+      "triangles": 14078,
+      "images": 4,
+      "materials": 10,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b29.glb",
+      "size_mib": 0.59,
+      "triangles": 8558,
+      "images": 2,
+      "materials": 8,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b30.glb",
+      "size_mib": 1.25,
+      "triangles": 18542,
+      "images": 2,
+      "materials": 14,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b31.glb",
+      "size_mib": 0.72,
+      "triangles": 10210,
+      "images": 4,
+      "materials": 12,
+      "ok": true,
+      "issues": []
+    },
+    {
+      "file": "bn023_b32.glb",
+      "size_mib": 1.769,
+      "triangles": 26651,
+      "images": 2,
+      "materials": 10,
+      "ok": true,
+      "issues": []
+    }
+  ]
+}
