@@ -48,16 +48,37 @@ jobs:
             zlib1g-dev libcurl4-openssl-dev libssl-dev \
             libfontconfig1-dev libfreetype-dev libpng-dev libjpeg-turbo8-dev
 
-      - name: Inject bern_qa_snapshot.cpp into driving-simulator.cpp/tools/dev
+      - name: Patch upstream baunatal_qa_snapshot.cpp into region-agnostic bern_qa_snapshot.cpp
         run: |
-          cp tools/bern_qa_snapshot.cpp driving-simulator.cpp/tools/dev/bern_qa_snapshot.cpp
+          python3 - <<'PY'
+          from pathlib import Path
+          src_p = Path("driving-simulator.cpp/tools/dev/baunatal_qa_snapshot.cpp")
+          dst_p = Path("driving-simulator.cpp/tools/dev/bern_qa_snapshot.cpp")
+          code = src_p.read_text(encoding="utf-8")
+          needle = 'plat::native::wait(game.boot(URLSearchParams("?start=free&vehicle=car&quality=" + opt.quality + "&traffic=0&lang=en&view=chase&at=801,198,-90")));'
+          assert needle in code, "Expected boot needle not found in upstream baunatal_qa_snapshot.cpp"
+          replacement = (
+              'std::string bootAt = "801,198,-90";\n'
+              '  if (!shots.empty()) {\n'
+              '    char bbuf[128];\n'
+              '    std::snprintf(bbuf, sizeof(bbuf), "%.1f,%.1f,%.1f", shots[0].px, shots[0].pz, shots[0].yawDeg);\n'
+              '    bootAt = bbuf;\n'
+              '  }\n'
+              '  plat::native::wait(game.boot(URLSearchParams("?start=free&vehicle=car&quality=" + opt.quality + "&traffic=0&lang=en&view=chase&at=" + bootAt)));'
+          )
+          code = code.replace(needle, replacement, 1)
+          code = code.replace('"baunatal_qa_snapshot"', '"bern_qa_snapshot"')
+          dst_p.write_text(code, encoding="utf-8")
+          print("Patched bern_qa_snapshot.cpp successfully:", len(code), "bytes")
+          PY
 
       - name: Cache ccache
         uses: actions/cache@v4
         with:
           path: ~/.ccache
-          key: bern-qa-ccache-${{ hashFiles('tools/bern_qa_snapshot.cpp') }}
+          key: bern-qa-ccache-v2-${{ hashFiles('.github/workflows/bern-ci.yml') }}
           restore-keys: |
+            bern-qa-ccache-v2-
             bern-qa-ccache-
 
       - name: Configure & compile bern_qa_snapshot (C++26)
