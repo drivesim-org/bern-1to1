@@ -61,7 +61,7 @@ jobs:
               'std::string bootAt = "801,198,-90";\n'
               '  if (!shots.empty()) {\n'
               '    char bbuf[128];\n'
-              '    std::snprintf(bbuf, sizeof(bbuf), "%.1f,%.1f,%.1f", shots[0].px, shots[0].pz, shots[0].yawDeg);\n'
+              '    std::snprintf(bbuf, sizeof(bbuf), "%.1f,%.1f,0.0", shots[0].px, shots[0].pz);\n'
               '    bootAt = bbuf;\n'
               '  }\n'
               '  plat::native::wait(game.boot(URLSearchParams("?start=free&vehicle=car&quality=" + opt.quality + "&traffic=0&lang=en&view=chase&at=" + bootAt)));'
