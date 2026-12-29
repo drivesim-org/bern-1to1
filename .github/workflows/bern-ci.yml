@@ -1,0 +1,139 @@
+name: Bern 1:1 DriveSim CI (Build QA Renderer, Audit & EGL Render)
+
+on:
+  workflow_dispatch:
+    inputs:
+      sector:
+        description: "Sector ID(s) to build/audit/render (e.g. BN-001 or BN-001,BN-002 or none)"
+        required: false
+        default: "none"
+      build_renderer:
+        description: "Compile bern_qa_snapshot from drivesim-org/driving-simulator.cpp"
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths:
+      - "tools/bern_qa_snapshot.cpp"
+      - ".github/workflows/bern-ci.yml"
+      - "sectors/**/build/*.py"
+      - "scripts/**"
+
+permissions:
+  contents: read
+
+jobs:
+  compile-renderer:
+    if: ${{ github.event_name == 'push' || inputs.build_renderer == true }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - name: Checkout bern-1to1
+        uses: actions/checkout@v4
+
+      - name: Checkout drivesim-org/driving-simulator.cpp
+        uses: actions/checkout@v4
+        with:
+          repository: drivesim-org/driving-simulator.cpp
+          path: driving-simulator.cpp
+          submodules: recursive
+
+      - name: Install native C++26 & headless EGL build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            g++-14 cmake ninja-build ccache pkg-config \
+            libegl-dev libgles2-mesa-dev libgbm-dev libdrm-dev \
+            libgl1-mesa-dri libegl1-mesa-dev mesa-utils \
+            zlib1g-dev libcurl4-openssl-dev libssl-dev \
+            libfontconfig1-dev libfreetype-dev libpng-dev libjpeg-turbo8-dev
+
+      - name: Inject bern_qa_snapshot.cpp into driving-simulator.cpp/tools/dev
+        run: |
+          cp tools/bern_qa_snapshot.cpp driving-simulator.cpp/tools/dev/bern_qa_snapshot.cpp
+
+      - name: Cache ccache
+        uses: actions/cache@v4
+        with:
+          path: ~/.ccache
+          key: bern-qa-ccache-${{ hashFiles('tools/bern_qa_snapshot.cpp') }}
+          restore-keys: |
+            bern-qa-ccache-
+
+      - name: Configure & compile bern_qa_snapshot (C++26)
+        run: |
+          cd driving-simulator.cpp
+          cmake -S . -B build -G Ninja \
+            -DCMAKE_CXX_COMPILER=g++-14 \
+            -DCMAKE_C_COMPILER=gcc-14 \
+            -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_CXX_COMPILER_LAUNCHER=ccache \
+            -DCMAKE_C_COMPILER_LAUNCHER=ccache
+          cmake --build build --target bern_qa_snapshot -j "$(nproc)"
+          strip build/bern_qa_snapshot
+          ls -lh build/bern_qa_snapshot
+          ./build/bern_qa_snapshot --help
+
+      - name: Upload compiled bern_qa_snapshot binary
+        uses: actions/upload-artifact@v4
+        with:
+          name: bern_qa_snapshot-linux-x86_64
+          path: driving-simulator.cpp/build/bern_qa_snapshot
+          retention-days: 30
+
+  audit-and-render-sectors:
+    needs: [compile-renderer]
+    if: ${{ always() && (needs.compile-renderer.result == 'success' || needs.compile-renderer.result == 'skipped') && inputs.sector != 'none' && inputs.sector != '' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - name: Checkout bern-1to1
+        uses: actions/checkout@v4
+
+      - name: Download compiled bern_qa_snapshot
+        uses: actions/download-artifact@v4
+        with:
+          name: bern_qa_snapshot-linux-x86_64
+          path: bin/
+
+      - name: Install runtime & Python deps (Mesa llvmpipe EGL + Pillow + numpy)
+        run: |
+          chmod +x bin/bern_qa_snapshot
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            libegl1 libgles2 libgl1-mesa-dri libgbm1 libcurl4 libfontconfig1 libfreetype6 \
+            python3-numpy python3-pil curl jq
+
+      - name: Fetch ch-bern map tiles & Bern landmarks from HuggingFace
+        run: |
+          mkdir -p qa_data_root/map/tiles qa_data_root/map/w qa_data_root/game_assets/landmarks
+          for f in map.json net.bin.gz rails.json.gz stops.json.gz lines.json.gz far.bin.gz air.json.gz; do
+            curl -sSL "https://huggingface.co/datasets/drivesim/map-assets/resolve/main/regions/ch-bern/$f" -o "qa_data_root/map/$f"
+          done
+          for p in $(curl -sSL "https://huggingface.co/api/datasets/drivesim/map-assets/tree/main/regions/ch-bern/w" | jq -r '.[].path'); do
+            curl -sSL "https://huggingface.co/datasets/drivesim/map-assets/resolve/main/$p" -o "qa_data_root/map/w/$(basename "$p")"
+          done
+          curl -sSL "https://huggingface.co/datasets/drivesim/map-assets/resolve/main/291.tar" -o 291.tar
+          tar -xf 291.tar -C qa_data_root/map/tiles
+          rm -f 291.tar
+          for f in qa_data_root/map/tiles/*; do
+            mv "$f" "${f}.fsb"
+          done
+          curl -sSL "https://raw.githubusercontent.com/drivesim-org/driving-simulator.blend/main/docs/game_assets/manifest.json" -o qa_data_root/game_assets/manifest.json
+          curl -sSL "https://huggingface.co/datasets/drivesim/bern-1to1/resolve/main/landmarks_bern.json" -o qa_data_root/game_assets/landmarks.json || echo '{"version":2,"region":"ch-bern","buildings":[],"decals":[]}' > qa_data_root/game_assets/landmarks.json
+          python3 scripts/ci_fetch_bern_glbs.py qa_data_root/game_assets
+
+      - name: Render Bern QA shots in real DriveSim C++ EGL engine
+        run: |
+          python3 scripts/ci_render_bern_sectors.py \
+            --binary bin/bern_qa_snapshot \
+            --data-dir qa_data_root \
+            --sectors "${{ inputs.sector }}" \
+            --out-dir ci_qa_renders
+
+      - name: Upload Bern C++ EGL QA renders
+        uses: actions/upload-artifact@v4
+        with:
+          name: bern-qa-renders-${{ github.run_id }}
+          path: ci_qa_renders/
+          retention-days: 14
