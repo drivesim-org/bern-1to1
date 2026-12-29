@@ -38,7 +38,7 @@ NATIVE_TREES = {
 def upload_gdrive_retry(local_path: Path, folder_id: str, max_retries: int = 10) -> bool:
     for attempt in range(max_retries):
         res = subprocess.run(
-            ["gdrive", "files", "upload", "--parent", folder_id, str(local_path)],
+            ["gdrive", "mutate", "upload", str(local_path), "--parent", folder_id],
             capture_output=True,
             text=True,
         )

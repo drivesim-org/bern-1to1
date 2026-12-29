@@ -66,6 +66,7 @@ jobs:
               '  }\n'
               '  plat::native::wait(game.boot(URLSearchParams("?start=free&vehicle=car&quality=" + opt.quality + "&traffic=0&lang=en&view=chase&at=" + bootAt)));'
           )
+          code = code.replace('#include "render/sky.h"', '#include "engine/sky.h"')
           code = code.replace(needle, replacement, 1)
           code = code.replace('"baunatal_qa_snapshot"', '"bern_qa_snapshot"')
           dst_p.write_text(code, encoding="utf-8")
